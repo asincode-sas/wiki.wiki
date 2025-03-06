@@ -1,22 +1,10 @@
 # Configuración de proyectos de express
 
-## Testing
+## Estructura de un proyecto de express
 
-` // package.json`
-
-```json
-"scripts": {
-  "test": "node --import ./test/setupTest.js --test",
-  "test:coverage": "npx c8 --reporter=lcov npm test"
-}
-```
-
-## Estructura de carpetas
-# Estructura de Carpetas del Proyecto Express
+### Estructura de Carpetas del Proyecto Express
 
 Este documento describe la estructura de archivos y carpetas utilizada en este proyecto basado en Express.
-
-## Estructura General
 
 ```plaintext
 📦 mi-app
@@ -51,13 +39,24 @@ Este documento describe la estructura de archivos y carpetas utilizada en este p
  ┣ 📜 .node-version
  ┣ 📜 .editorconfig
 
-## Alias
+### Alias
 
-` // package.json`
+`// package.json`
 
 ```json
 "imports": {
   "#*": "./src/*",
   "#test": "./test/*",
+}
+```
+
+## Testing
+
+`// package.json`
+
+```json
+"scripts": {
+  "test": "node --import ./test/setupTest.js --test",
+  "test:coverage": "npx c8 --reporter=lcov npm test"
 }
 ```
