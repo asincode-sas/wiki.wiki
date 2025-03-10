@@ -23,13 +23,13 @@ Este documento describe el estándar RESTful que se utiliza en la empresa para l
 - **Ejemplo:**
   - `PUT /companies/:id` - Actualiza completamente la compañía identificada por `id`.
 
-### 4. Actualizar Parcialmente Una Entidad PATCH
+### 4. Actualizar Parcialmente Una Entidad - PATCH
 - **Descripción:** Actualiza parcialmente un recurso existente.
 - **Uso:** Modificar únicamente ciertos campos de la entidad especificada por el `id`.
 - **Ejemplo:**
   - `PATCH /companies/:id` - Modifica parcialmente la compañía identificada por `id` (solo campos enviados en el body).
 
-### 5. Eliminar Una Entidad DELETE
+### 5. Eliminar Una Entidad - DELETE
 - **Descripción:** Elimina un recurso existente.
 - **Uso:** Eliminación física o lógica de un recurso identificado por `id`.
 - **Ejemplo:**
