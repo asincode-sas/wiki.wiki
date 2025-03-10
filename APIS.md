@@ -4,32 +4,32 @@ Este documento describe el estándar RESTful que se utiliza en la empresa para l
 
 ## Métodos HTTP
 
-### 1. GET
+### 1. Listar información - GET
 - **Descripción:** Recupera información desde el servidor.
 - **Uso:** Consultar recursos individuales o listas de recursos.
 - **Ejemplos:**
   - `GET /companies` - Lista todas las compañías. Se pueden aplicar filtros mediante query params (e.g., `?name=example`).
   - `GET /companies/:id` - Obtiene una compañía específica por `id` o `slug`.
 
-### 2. POST
+### 2. Crear Una Entidad - POST
 - **Descripción:** Crea un nuevo recurso en el servidor.
 - **Uso:** Enviar datos a través del body de la solicitud para crear un recurso.
 - **Ejemplo:**
   - `POST /companies` - Crea una nueva compañía con la información proporcionada en el body (e.g., JSON con los campos necesarios).
 
-### 3. PUT
+### 3. Actualizar Una Entidad - PUT
 - **Descripción:** Reemplaza completamente un recurso existente.
 - **Uso:** Sobreescribir completamente la entidad especificada por el `id`.
 - **Ejemplo:**
   - `PUT /companies/:id` - Actualiza completamente la compañía identificada por `id`.
 
-### 4. PATCH
+### 4. Actualizar Parcialmente Una Entidad PATCH
 - **Descripción:** Actualiza parcialmente un recurso existente.
 - **Uso:** Modificar únicamente ciertos campos de la entidad especificada por el `id`.
 - **Ejemplo:**
   - `PATCH /companies/:id` - Modifica parcialmente la compañía identificada por `id` (solo campos enviados en el body).
 
-### 5. DELETE
+### 5. Eliminar Una Entidad DELETE
 - **Descripción:** Elimina un recurso existente.
 - **Uso:** Eliminación física o lógica de un recurso identificado por `id`.
 - **Ejemplo:**
