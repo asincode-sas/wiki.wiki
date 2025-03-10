@@ -86,3 +86,24 @@ Content-Type: application/json
 }
 ```
 
+## Health Check
+- **Descripción:** Permite verificar que el servicio está activo y funcionando correctamente.
+- **Uso:**
+  - `GET /health` - Retorna un estado `200 OK` si el servicio está operativo.
+  - Este endpoint no está versionado y no requiere autenticación.
+
+- **Ejemplo de implementación:**
+```javascript
+app.get('/health', (_, res) => {
+  res.send({
+    uptime: process.uptime(),
+    message: "Ok",
+    date: new Date()
+  });
+});
+```
+
+- **Descripción:** Permite verificar que el servicio está activo y funcionando correctamente.
+- **Uso:**
+  - `GET /health` - Retorna un estado `200 OK` si el servicio está operativo.
+  - Este endpoint no está versionado y no requiere autenticación.
