@@ -39,6 +39,7 @@ Este documento describe la estructura de archivos y carpetas utilizada en este p
  ┗ 📜 .gitignore
  ┣ 📜 .node-version
  ┣ 📜 .editorconfig
+```
 
 ### Alias
 
