@@ -19,14 +19,15 @@ Este documento describe la estructura de archivos y carpetas utilizada en este p
  ┣ 📂 src
  ┃ ┣ 📂 config
  ┃ ┃ ┗ 📜 database.js
+ ┃ ┃ ┗ 📜 environment.js
  ┃ ┣ 📂 controllers
- ┃ ┃ ┗ 📜 userController.js
+ ┃ ┃ ┗ 📜 user.controller.js
  ┃ ┣ 📂 middlewares
- ┃ ┃ ┗ 📜 authMiddleware.js
+ ┃ ┃ ┗ 📜 auth.middleware.js
  ┃ ┣ 📂 models
- ┃ ┃ ┗ 📜 userModel.js
+ ┃ ┃ ┗ 📜 user.model.js
  ┃ ┣ 📂 routes
- ┃ ┃ ┗ 📜 userRoutes.js
+ ┃ ┃ ┗ 📜 user.route.js
  ┃ ┣ 📜 app.js
  ┣ 📂 test
  ┃ ┗ 📜 setupTest.js
