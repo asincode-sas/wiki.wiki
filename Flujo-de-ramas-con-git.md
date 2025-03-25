@@ -65,6 +65,6 @@ Para más información ver la [convención de commits](https://commitlint.js.org
 Ejemplo:
 
 ```bash
-git commit -m fix(shopping-cart): corrige validación de los formularios
+git commit -m "fix(shopping-cart): corrige validación de los formularios"
 ```
 Estas buenas prácticas permiten realizar un código limpio, organizado y escalable.
