@@ -14,6 +14,7 @@ Este documento define el stack de tecnologías autorizado para el desarrollo fro
 | `TailwindCSS`        | 4.x           | Framework de estilos utilitarios.               |
 | `Axios`              | 1.7.x         | Cliente HTTP para hacer peticiones a APIs.      |
 | `Vitest`             | latest        | Framework de pruebas para `Vite`.                 |
+| `Zod`               | 3.x         | Validación y tipado de datos.        |
 
 
 ## 2. Requisitos y Consideraciones
