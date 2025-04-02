@@ -15,6 +15,7 @@ Este documento define el stack de tecnologías autorizado para el desarrollo bac
 | `sequelize-test-helpers`    | 1.4.x         | Herramientas para pruebas unitarias con `Sequelize`. |
 | `Slug`                      | 10.x          | Generador de slugs para URLs amigables.       |
 | `http-status`               | 2.1.x         | Códigos de estado HTTP estandarizados.        |
+| `Zod`               | 3.x         | Validación y tipado de datos.        |
 
 ## 2. Requisitos y Consideraciones
 
