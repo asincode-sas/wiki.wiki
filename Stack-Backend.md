@@ -1,4 +1,4 @@
-# Guía de Stack Tecnológico para el Desarrollo Backend
+# Stack Tecnológico para el Desarrollo Backend
 
 Este documento define el stack de tecnologías autorizado para el desarrollo backend. El uso de estas herramientas es obligatorio para garantizar estandarización, compatibilidad y facilidad de mantenimiento en los proyectos.
 
