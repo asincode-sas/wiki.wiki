@@ -72,7 +72,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
 }
 ```
 
-## 4. Testing
+### 3.2 Testing
 
 `// package.json`
 
@@ -83,7 +83,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
 }
 ```
 
-## 5. Buenas Prácticas
+## 4. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 - Seguir las convenciones de codificación y documentación.
