@@ -23,7 +23,67 @@ Este documento define el stack de tecnologías autorizado para el desarrollo bac
 - **Consistencia**: Todos los desarrolladores deben seguir este stack sin modificaciones.
 - **Configuración**: Se recomienda utilizar `npm` para gestionar dependencias.
 
-## 3. Buenas Prácticas
+## 3. Estructura de un proyecto
+Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
+
+```plaintext
+📦 mi-app
+ ┣ 📂 .github
+ ┃ ┗ 📂 workflows
+ ┃ ┃ ┗ 📜 idle-prs.yaml
+ ┃ ┃ ┗ 📜 idle-prs.yaml
+ ┃ ┃ ┗ 📜 unit-tests.yaml
+ ┣ 📂 .husky
+ ┃ ┗ 📜 pre-commit
+ ┃ ┗ 📜 commit-msg
+ ┣ 📂 src
+ ┃ ┣ 📂 config
+ ┃ ┃ ┗ 📜 database.js
+ ┃ ┃ ┗ 📜 environment.js
+ ┃ ┣ 📂 controllers
+ ┃ ┃ ┗ 📜 user.controller.js
+ ┃ ┣ 📂 middlewares
+ ┃ ┃ ┗ 📜 auth.middleware.js
+ ┃ ┣ 📂 models
+ ┃ ┃ ┗ 📜 user.model.js
+ ┃ ┣ 📂 routes
+ ┃ ┃ ┗ 📜 user.route.js
+ ┃ ┣ 📜 app.js
+ ┣ 📂 test
+ ┃ ┗ 📜 setupTest.js
+ ┣ 📜 package.json
+ ┣ 📜 eslint.config.js
+ ┣ 📜 commitlint.config.js
+ ┣ 📜 jsconfig.json
+ ┣ 📜 README.md
+ ┗ 📜 .gitignore
+ ┣ 📜 .node-version
+ ┣ 📜 .editorconfig
+```
+
+### 3.1 Alias
+
+`// package.json`
+
+```json
+"imports": {
+  "#*": "./src/*",
+  "#test": "./test/*",
+}
+```
+
+## 4. Testing
+
+`// package.json`
+
+```json
+"scripts": {
+  "test": "node --import ./test/setupTest.js --test",
+  "test:coverage": "npx c8 --reporter=lcov npm test"
+}
+```
+
+## 5. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 - Seguir las convenciones de codificación y documentación.
