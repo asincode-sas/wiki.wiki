@@ -50,8 +50,8 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
  ┃ ┃ ┗ 📜 user.model.js
  ┃ ┣ 📂 routes
  ┃ ┃ ┗ 📜 user.route.js
- ┃ ┣ 📜 app.js
  ┃ ┣ 📂 services
+ ┃ ┣ 📜 app.js
  ┣ 📂 test
  ┃ ┗ 📜 setupTest.js
  ┣ 📜 package.json
