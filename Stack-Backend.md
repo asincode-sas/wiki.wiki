@@ -36,12 +36,14 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
  ┣ 📂 .husky
  ┃ ┗ 📜 pre-commit
  ┃ ┗ 📜 commit-msg
+ ┣ 📂 scripts
  ┣ 📂 src
  ┃ ┣ 📂 config
  ┃ ┃ ┗ 📜 database.js
  ┃ ┃ ┗ 📜 environment.js
  ┃ ┣ 📂 controllers
  ┃ ┃ ┗ 📜 user.controller.js
+ ┃ ┣ 📂 data
  ┃ ┣ 📂 middlewares
  ┃ ┃ ┗ 📜 auth.middleware.js
  ┃ ┣ 📂 models
@@ -49,6 +51,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
  ┃ ┣ 📂 routes
  ┃ ┃ ┗ 📜 user.route.js
  ┃ ┣ 📜 app.js
+ ┃ ┣ 📂 services
  ┣ 📂 test
  ┃ ┗ 📜 setupTest.js
  ┣ 📜 package.json
