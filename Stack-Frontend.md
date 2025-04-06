@@ -23,7 +23,72 @@ Este documento define el stack de tecnologías autorizado para el desarrollo fro
 - **Consistencia**: Todos los desarrolladores deben seguir este stack sin modificaciones.
 - **Configuración**: Se recomienda utilizar `npm` para gestionar dependencias.
 
-## 3. Buenas Prácticas
+## 3. Estructura de un proyecto
+Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, React y TailwindCSS.
+
+```plaintext
+📦 mi-app
+ ┣ 📂 .github
+ ┃ ┗ 📂 workflows
+ ┃ ┃ ┗ 📜 idle-prs.yaml
+ ┃ ┃ ┗ 📜 idle-prs.yaml
+ ┃ ┃ ┗ 📜 unit-tests.yaml
+ ┣ 📂 .husky
+ ┃ ┗ 📜 pre-commit
+ ┃ ┗ 📜 commit-msg
+ ┣ 📂 public
+ ┣ 📂 src
+ ┃ ┣ 📂 assets
+ ┃ ┃ ┗ 📜 react.svg
+ ┃ ┣ 📂 components
+ ┃ ┣ 📂 contexts
+ ┃ ┣ 📂 hooks
+ ┃ ┣ 📂 layouts
+ ┃ ┣ 📂 plugins
+ ┃ ┣ 📂 providers
+ ┃ ┣ 📂 services
+ ┃ ┣ 📂 utils
+ ┃ ┣ 📂 views
+ ┃ ┣ 📜 App.jsx
+ ┃ ┣ 📜 index.css
+ ┃ ┣ 📜 main.jsx
+ ┣ 📂 test
+ ┃ ┗ 📜 setupTest.js
+ ┣ 📜 package.json
+ ┣ 📜 eslint.config.js
+ ┣ 📜 commitlint.config.js
+ ┣ 📜 vite.config.js
+ ┣ 📜 jsconfig.json
+ ┣ 📜 README.md
+ ┣ 📜 index.html
+ ┣ 📜 .gitignore
+ ┣ 📜 .node-version
+ ┣ 📜 .editorconfig
+```
+
+### 3.1 Alias
+
+`// package.json`
+
+```json
+"imports": {
+  "@*": "./src/*",
+  "@test": "./test/*",
+}
+```
+
+### 3.2 Testing
+
+`// package.json`
+
+```json
+"scripts": {
+  "test": "vitest run --coverage --reporter=html --reporter=default",
+  "test:coverage": "vitest run --coverage",
+}
+```
+
+## 4. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 
