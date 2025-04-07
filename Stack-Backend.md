@@ -43,7 +43,6 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
  ┃ ┃ ┗ 📜 environment.js
  ┃ ┣ 📂 controllers
  ┃ ┃ ┗ 📜 user.controller.js
- ┃ ┣ 📂 data
  ┃ ┣ 📂 middlewares
  ┃ ┃ ┗ 📜 auth.middleware.js
  ┃ ┣ 📂 models
