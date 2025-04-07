@@ -49,7 +49,9 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
  ┃ ┃ ┗ 📜 user.model.js
  ┃ ┣ 📂 routes
  ┃ ┃ ┗ 📜 user.route.js
+ ┃ ┣ 📂 schemas
  ┃ ┣ 📂 services
+ ┃ ┣ 📂 utils
  ┃ ┣ 📜 app.js
  ┣ 📂 test
  ┃ ┗ 📜 setupTest.js
