@@ -37,6 +37,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┃ ┗ 📜 pre-commit
  ┃ ┗ 📜 commit-msg
  ┣ 📂 public
+ ┣ 📂 scripts
  ┣ 📂 src
  ┃ ┣ 📂 assets
  ┃ ┃ ┗ 📜 react.svg
