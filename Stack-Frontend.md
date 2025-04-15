@@ -177,7 +177,7 @@ format_date.js  ❌ (no usar guiones bajos).
 format-date.js  ❌ (no usar guiones).
 ```
 
-### 5. Idioma del Código y Comentarios
+### 4.3. Idioma del Código y Comentarios
 ✅ Todo el código y nombres de archivos deben estar en **inglés**.
 
 #### 👍 Ejemplos Correctos:
@@ -197,7 +197,23 @@ validarEntrada.js     ❌
 
 ⚠️ **Excepción:** Variables de entorno y documentación interna pueden estar en español si es necesario.
 
-## 6. Buenas Prácticas
+### 🔢 4.4 Resumen de Nomenclatura
+---
+
+| Tipo                  | Formato          | Ejemplo Correcto           |
+|---------------------- |------------------|----------------------------|
+| Carpetas              | kebab-case       | `components/`, `utils/`    |
+| Componentes           | PascalCase       | `ProductCard.jsx`          |
+| Hooks                 | camelCase (use)  | `useCart.js`               |
+| Context API           | PascalCase       | `CartContext.jsx`          |
+| Funciones y Helpers   | camelCase        | `formatDate.js`            |
+| Variables Globales    | UPPER_SNAKE_CASE | `API_URL`                  |
+| Estilos (Tailwind)    | kebab-case       | `primary`, `primary-dark`  |
+| Idioma del código     | Inglés           | `ProductCard.jsx`          |
+
+---
+
+## 5. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 
