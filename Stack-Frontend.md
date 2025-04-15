@@ -197,6 +197,34 @@ validarEntrada.js     ❌
 
 ⚠️ **Excepción:** Variables de entorno y documentación interna pueden estar en español si es necesario.
 
+### 4.4. Otros Estándares
+
+✅ **Comillas simples:** Se aplican comillas simples para strings o imports.
+
+✅ **Exports:**
+
+```js
+export default InputGroups() {
+  // cuando exportamos un único elemento en el archivo, como componentes.
+}
+
+export default getValues()
+
+export const getValues = () => {
+  // cuando exportamos varias funciones en un mismo archivo y funciones tipo utils, custom Hooks.
+}
+```
+
+✅ **Variables en JavaScript:**
+- `camelCase` para variables y funciones: `totalPrice`, `fetchData()`.
+- `UPPER_SNAKE_CASE` para constantes globales: `API_URL`.
+
+✅ **Manejo de Estilos y Plantillas:**
+- Se reemplazan los colores de Tailwind sin extender para evitar el uso de los predeterminados.
+- No se deben quemar estilos en los componentes, asegurando su reutilización.
+- Uso de librerías como **i18n** para remover los textos fijos y garantizar soporte multilenguaje.
+
+
 ### 🔢 4.4 Resumen de Nomenclatura
 ---
 
