@@ -14,7 +14,9 @@ Este documento define el stack de tecnologías autorizado para el desarrollo fro
 | `TailwindCSS`        | 4.x           | Framework de estilos utilitarios.               |
 | `Axios`              | 1.7.x         | Cliente HTTP para hacer peticiones a APIs.      |
 | `Vitest`             | latest        | Framework de pruebas para `Vite`.                 |
+| `React Testing Library` | latest     | Utilidades para probar componentes de React enfocándose en el comportamiento del usuario. |
 | `Zod`               | 3.x         | Validación y tipado de datos.        |
+| `i18next` (`react-i18next`) | latest | Internacionalización de aplicaciones React.      |
 
 
 ## 2. ✅ Requisitos y Consideraciones
