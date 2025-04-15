@@ -2,7 +2,7 @@
 
 Este documento define el stack de tecnologías autorizado para el desarrollo frontend. El uso de estas herramientas es obligatorio para garantizar estandarización, compatibilidad y facilidad de mantenimiento en los proyectos.
 
-## 1. Tecnologías Autorizadas
+## 1. 🛠️ Tecnologías Autorizadas
 
 | Tecnología            | Versión Mínima | Descripción                                      |
 |----------------------|---------------|--------------------------------------------------|
@@ -17,13 +17,13 @@ Este documento define el stack de tecnologías autorizado para el desarrollo fro
 | `Zod`               | 3.x         | Validación y tipado de datos.        |
 
 
-## 2. Requisitos y Consideraciones
+## 2. ✅ Requisitos y Consideraciones
 
 - **Versiones**: Se debe usar al menos la versión indicada en la tabla. Las actualizaciones deben ser validadas antes de implementarse en los proyectos.
 - **Consistencia**: Todos los desarrolladores deben seguir este stack sin modificaciones.
 - **Configuración**: Se recomienda utilizar `npm` para gestionar dependencias.
 
-## 3. Estructura de un proyecto
+## 3. 📂 Estructura de un proyecto
 Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, React y TailwindCSS.
 
 ```plaintext
@@ -89,7 +89,115 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
 }
 ```
 
-## 4. Buenas Prácticas
+## 4. 📂 Reglas de Nomenclatura y Formato
+
+### 4.1. Nombres de Carpetas
+✅ **Formato:** kebab-case (minúsculas y separadas por guiones).
+
+#### 👍 Ejemplos Correctos:
+```
+components/
+ui/
+contexts/
+providers/
+```
+
+#### ❌ Evitar:
+```
+Components/     ❌ (mayúscula innecesaria)
+UIComponents/   ❌ (sin kebab-case)
+ContextFiles/   ❌ (nombre muy largo)
+```
+
+### 4.2. Nombres de Archivos
+
+#### 💽 Componentes React (.jsx)
+✅ **Formato:** PascalCase (Cada palabra inicia con mayúscula).
+
+#### 👍 Ejemplos Correctos:
+```
+Header.jsx
+ProductCard.jsx
+UserProfile.jsx
+```
+
+#### ❌ Evitar:
+```
+header.jsx              ❌ (debe iniciar en mayúscula).
+product-card.jsx        ❌ (kebab-case no recomendado para componentes).
+Userprofile.jsx         ❌ (inconsistencia en mayúsculas).
+```
+
+#### 🔗 Hooks Personalizados (.jsx)
+✅ **Formato:** camelCase y deben iniciar con `use` (convención de React).
+
+#### 👍 Ejemplos Correctos:
+```
+useCart.jsx
+useFetchData.jsx
+useAuth.jsx
+```
+
+#### ❌ Evitar:
+```
+UseCart.js    ❌ (mayúscula innecesaria).
+cartHook.js   ❌ (sin el prefijo use).
+usecart.js    ❌ (iniciar en minúscula la segunda palabra).
+```
+
+#### 📊 Context API (.jsx, .tsx)
+✅ **Formato:** PascalCase con `Context` al final.
+
+#### 👍 Ejemplos Correctos:
+```
+CartContext.jsx
+AuthContext.jsx
+```
+
+#### ❌ Evitar:
+```
+cartContext.jsx ❌ (debe ser PascalCase).
+Authcontext.jsx ❌ (inconsistencia en mayúsculas).
+```
+
+#### 🛠️ Utilidades, Helpers y Services (.js, .ts)
+✅ **Formato:** camelCase.
+
+#### 👍 Ejemplos Correctos:
+```
+formatDate.js
+calculateTotal.js
+validateInput.js
+```
+
+#### ❌ Evitar:
+```
+FormatDate.js   ❌ (no debe ser PascalCase).
+format_date.js  ❌ (no usar guiones bajos).
+format-date.js  ❌ (no usar guiones).
+```
+
+### 5. Idioma del Código y Comentarios
+✅ Todo el código y nombres de archivos deben estar en **inglés**.
+
+#### 👍 Ejemplos Correctos:
+```
+ProductCard.jsx
+CartContext.jsx
+useAuth.js
+validateInput.js
+```
+
+#### ❌ Evitar archivos o código en español:
+```
+TarjetaProducto.jsx   ❌
+CarritoContext.jsx    ❌
+validarEntrada.js     ❌
+```
+
+⚠️ **Excepción:** Variables de entorno y documentación interna pueden estar en español si es necesario.
+
+## 6. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 
