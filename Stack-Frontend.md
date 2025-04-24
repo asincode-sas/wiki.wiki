@@ -97,14 +97,17 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
 ✅ **Formato:** kebab-case (minúsculas y separadas por guiones).
 
 #### 👍 Ejemplos Correctos:
+
 ```
+data/
 components/
-ui/
 contexts/
 providers/
+ui/
 ```
 
 #### ❌ Evitar:
+
 ```
 Components/     ❌ (mayúscula innecesaria)
 UIComponents/   ❌ (sin kebab-case)
@@ -114,6 +117,7 @@ ContextFiles/   ❌ (nombre muy largo)
 ### 4.2. Nombres de Archivos
 
 #### 💽 Componentes React (.jsx)
+
 ✅ **Formato:** PascalCase (Cada palabra inicia con mayúscula).
 
 #### 👍 Ejemplos Correctos:
@@ -166,6 +170,7 @@ Authcontext.jsx ❌ (inconsistencia en mayúsculas).
 ✅ **Formato:** camelCase.
 
 #### 👍 Ejemplos Correctos:
+
 ```
 formatDate.js
 calculateTotal.js
@@ -173,10 +178,31 @@ validateInput.js
 ```
 
 #### ❌ Evitar:
+
 ```
 FormatDate.js   ❌ (no debe ser PascalCase).
 format_date.js  ❌ (no usar guiones bajos).
 format-date.js  ❌ (no usar guiones).
+```
+
+#### 📁 Archivos JSON (carpeta `data/`)
+
+✅ **Formato:** camelCase (la primera palabra en minúscula, las siguientes con mayúscula).
+
+#### 👍 Ejemplos Correctos:
+
+```
+paymentMethods.json
+themeColors.json
+supportChannels.json
+```
+
+#### ❌ Evitar:
+
+```
+PaymentMethods.js   ❌ (no debe ser PascalCase).
+theme_colors.js  ❌ (no usar guiones bajos).
+support-channels.js  ❌ (no usar guiones).
 ```
 
 ### 4.3. Idioma del Código y Comentarios
@@ -230,16 +256,17 @@ export const getValues = () => {
 ### 🔢 4.4 Resumen de Nomenclatura
 ---
 
-| Tipo                  | Formato          | Ejemplo Correcto           |
-|---------------------- |------------------|----------------------------|
-| Carpetas              | kebab-case       | `components/`, `utils/`    |
-| Componentes           | PascalCase       | `ProductCard.jsx`          |
-| Hooks                 | camelCase (use)  | `useCart.js`               |
-| Context API           | PascalCase       | `CartContext.jsx`          |
-| Funciones y Helpers   | camelCase        | `formatDate.js`            |
-| Variables Globales    | UPPER_SNAKE_CASE | `API_URL`                  |
-| Estilos (Tailwind)    | kebab-case       | `primary`, `primary-dark`  |
-| Idioma del código     | Inglés           | `ProductCard.jsx`          |
+| Tipo                  | Formato              | Ejemplo Correcto                   |
+|-----------------------|----------------------|------------------------------------|
+| Carpetas              | kebab-case           | `components/`, `utils/`            |
+| Componentes           | PascalCase           | `ProductCard.jsx`                  |
+| Hooks                 | camelCase (use)      | `useCart.js`                       |
+| Context API           | PascalCase           | `CartContext.jsx`                  |
+| Funciones y Helpers   | camelCase            | `formatDate.js`                    |
+| Variables Globales    | UPPER_SNAKE_CASE     | `API_URL`                          |
+| Estilos (Tailwind)    | kebab-case           | `primary`, `primary-dark`          |
+| Archivos JSON (data/) | camelCase            | `paymentMethods.json`              |
+| Idioma del código     | Inglés               | `ProductCard.jsx`                  |
 
 ---
 
