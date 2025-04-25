@@ -28,7 +28,7 @@
     <img src="https://github.com/daniOsorioAlvarez.png" width="80">
   </a>
   <br>
-  <strong>Daniela</strong><br>
+  <strong>Daniela Osorio</strong><br>
   <span>
     Líder SCRUM
   </span>
