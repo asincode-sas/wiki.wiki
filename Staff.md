@@ -34,7 +34,7 @@
   <h2>🖥️ Equipos de desarrollo</h2>
   <table style="text-align: center;">
     <tr>
-      <td align="top">
+      <td style="vertical-align: top;">
         <h3>🌐 Frontend</h3>
         <div>
           <a href="https://github.com/JulSarmiento" target="_blank">
@@ -72,7 +72,7 @@
           <strong>Jacob López</strong><br>
         </div>
       </td>
-      <td align="top">
+      <td  style="vertical-align: top;">
         <h3>⚓Backend</h3>
         <div>
           <a href="https://github.com/alejojsjs14" target="_blank">
@@ -103,13 +103,13 @@
           <strong>Juan M Henao</strong>
         </div>
       </td>
-      <td align="top">
-        <h3>Producto Interno</h3>
+      <td  style="vertical-align: top;">
+        <h3>🚧 Producto Interno</h3>
         <div>
           <a href="https://github.com/" target="_blank">
             <img src="https://github.com/octocat.png" width="60">
           </a><br>
-          <strong>Mauricio López</strong><br>
+          <strong>Jonathan Rodríguez</strong><br>
           <span>Representante</span>
         </div>
         <br><br>
@@ -117,14 +117,14 @@
           <a href="https://github.com/" target="_blank">
             <img src="https://github.com/octocat.png" width="60">
           </a><br>
-          <strong>Jonathan</strong>
+          <strong>Mauricio López</strong>
         </div>
         <br><br>
         <div>
           <a href="https://github.com/" target="_blank">
             <img src="https://github.com/octocat.png" width="60">
           </a><br>
-          <strong>David</strong>
+          <strong>David</strong>br
           <span>Practicante</span>
         </div>
         <br><br>
