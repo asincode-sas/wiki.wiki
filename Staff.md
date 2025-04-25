@@ -12,8 +12,8 @@
       <span>Lineamiento Técnico</span>
     </td>
     <td align="center" width="50%">
-      <a href="#" target="_blank">
-        <img src="https://github.com/octocat.png" width="80">
+      <a href="https://github.com/Sebas2402" target="_blank">
+        <img src="https://github.com/Sebas2402.png" width="80">
       </a><br>
       <strong>Sebastián Rincón</strong><br>
       <span>PM</span>
@@ -65,8 +65,8 @@
         <span>Representante</span>
       </td>
       <td align="center">
-        <a href="https://github.com/" target="_blank">
-          <img src="https://github.com/octocat.png" width="60">
+        <a href="https://github.com/Jonathan1040" target="_blank">
+          <img src="https://github.com/Jonathan1040.png" width="60">
         </a><br>
         <strong>Jonathan Rodríguez</strong><br>
         <span>Representante</span>
@@ -86,8 +86,8 @@
         <strong>Juan M Henao</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/" target="_blank">
-          <img src="https://github.com/octocat.png" width="60">
+        <a href="https://github.com/MauroLope" target="_blank">
+          <img src="https://github.com/MauroLope.png" width="60">
         </a><br>
         <strong>Mauricio López</strong>
       </td>
@@ -106,10 +106,10 @@
         <strong>Esteban Toro</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/" target="_blank">
-          <img src="https://github.com/octocat.png" width="60">
+        <a href="https://github.com/DavidQRy" target="_blank">
+          <img src="https://github.com/DavidQRy.png" width="60">
         </a><br>
-        <strong>David</strong><br>
+        <strong>David Quintero</strong><br>
         <span>Practicante</span>
       </td>
     </tr>
@@ -127,10 +127,10 @@
         <strong>Wilmar Ramirez</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/" target="_blank">
-          <img src="https://github.com/octocat.png" width="60">
+        <a href="https://github.com/DanielGomez23" target="_blank">
+          <img src="https://github.com/DanielGomez23.png" width="60">
         </a><br>
-        <strong>Daniel</strong><br>
+        <strong>Daniel Marin</strong><br>
         <span>Practicante</span>
       </td>
     </tr>
