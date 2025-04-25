@@ -19,7 +19,6 @@
     </tr>
   </table>
   <br>
-
   <!-- Coordinadora -->
   <a href="https://github.com/daniOsorioAlvarez" target="_blank">
     <img src="https://github.com/daniOsorioAlvarez.png" width="80">
@@ -29,9 +28,7 @@
   <span>
     Líder SCRUM Gestora de comunicaciones
   </span>
-
   <br><br>
-
   <!-- Equipos -->
   <table>
     <tr>
@@ -39,7 +36,6 @@
         <h2>
           <strong>Equipo Frontend</strong>
         </h2>
-
         <div>
           <a href="https://github.com/JulSarmiento" target="_blank">
             <img src="https://github.com/JulSarmiento.png" width="60">
@@ -47,36 +43,28 @@
           <strong>Julieth Sarmiento</strong><br>
           <span>Representante Front</span>
         </div>
-        
         <br><br>
-
         <div>
           <a href="https://github.com/RamssCR" target="_blank">
             <img src="https://github.com/RamssCR.png" width="60">
           </a><br>
           <strong>Ramses</strong>
         </div>
-        
         <br><br>
-
         <div>
           <a href="https://github.com/criscamideas" target="_blank">
             <img src="https://github.com/criscamideas.png" width="60">
           </a><br>
           <strong>Cristian Alzate</strong>
         </div>
-        
         <br><br>
-
         <div>
           <a href="https://github.com/jero345" target="_blank">
             <img src="https://github.com/jero345.png" width="60">
           </a><br>
           <strong>Jerónimo</strong>
         </div>
-        
         <br><br>
-
         <div>
           <a href="https://github.com/Jacoblm49" target="_blank">
             <img src="https://github.com/Jacoblm49.png" width="60">
@@ -84,7 +72,6 @@
           <strong>Jacob</strong>
           <span>Practicante</span>
         </div>
-
       </td>
   </table>
 </div>
