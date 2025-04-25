@@ -23,7 +23,7 @@
 
 <h2 align="center" markdown="1">🚨 Comunicaciones</h2>
 
-<section align="center" markdown="1">
+<div align="center" markdown="1">
   <a href="https://github.com/daniOsorioAlvarez" target="_blank">
     <img src="https://github.com/daniOsorioAlvarez.png" width="80">
   </a>
@@ -32,115 +32,115 @@
   <span>
     Líder SCRUM
   </span>
-</section>
+</div>
 
 <h2 align="center" markdown="1">🖥️ Equipos de desarrollo</h2>
 
 <table align="center" markdown="1" style="text-align: center;">
-  <tr>
-    <td style="vertical-align: top;">
+  <thead>
+    <th align="center" width="33%">
       <h3>🌐 Frontend</h3>
     </td>
-
-    <td style="vertical-align: top;">
+    <th align="center" width="33%">
       <h3>⚓ Backend</h3>
     </td>
-
-    <td style="vertical-align: top;">
+    <th align="center" width="33%">
       <h3>🚧 Producto Interno</h3>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/JulSarmiento" target="_blank">
-        <img src="https://github.com/JulSarmiento.png" width="60">
-      </a><br>
-      <strong>Julieth Sarmiento</strong><br>
-      <span>Representante</span>
-    </td>
-    <td>
-      <a href="https://github.com/alejojsjs14" target="_blank">
-        <img src="https://github.com/alejojsjs14.png" width="60">
-      </a><br>
-      <strong>Alejandro Molina</strong><br>
-      <span>Representante</span>
-    </td>
-    <td>
-      <a href="https://github.com/" target="_blank">
-        <img src="https://github.com/octocat.png" width="60">
-      </a><br>
-      <strong>Jonathan Rodríguez</strong><br>
-      <span>Representante</span>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/criscamideas" target="_blank">
-        <img src="https://github.com/criscamideas.png" width="60">
-      </a><br>
-      <strong>Cristian Alzate</strong>
-    </td>
-    <td>
-      <a href="https://github.com/JuanMaa15" target="_blank">
-        <img src="https://github.com/JuanMaa15.png" width="60">
-      </a><br>
-      <strong>Juan M Henao</strong>
-    </td>
-    <td>
-      <a href="https://github.com/" target="_blank">
-        <img src="https://github.com/octocat.png" width="60">
-      </a><br>
-      <strong>Mauricio López</strong>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Jacoblm49" target="_blank">
-        <img src="https://github.com/Jacoblm49.png" width="60">
-      </a><br>
-      <strong>Jacob López</strong><br>
-    </td>
-    <td>
-      <a href="https://github.com/vera916developer" target="_blank">
-        <img src="https://github.com/vera916developer.png" width="60">
-      </a><br>
-      <strong>Esteban Toro</strong>
-    </td>
-    <td>
-      <a href="https://github.com/" target="_blank">
-        <img src="https://github.com/octocat.png" width="60">
-      </a><br>
-      <strong>David</strong><br>
-      <span>Practicante</span>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/jero345" target="_blank">
-        <img src="https://github.com/jero345.png" width="60">
-      </a><br>
-      <strong>Jerónimo Botero</strong>
-    </td>
-    <td>
-      <a href="https://github.com/wilmarRamirez" target="_blank">
-        <img src="https://github.com/wilmarRamirez.png" width="60">
-      </a><br>
-      <strong>Wilmar Ramirez</strong>
-    </td>
-    <td>
-      <a href="https://github.com/" target="_blank">
-        <img src="https://github.com/octocat.png" width="60">
-      </a><br>
-      <strong>Daniel</strong><br>
-      <span>Practicante</span>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/RamssCR" target="_blank">
-        <img src="https://github.com/RamssCR.png" width="60">
-      </a><br>
-      <strong>Ramses Pérez</strong>
-    </td>
-  </tr>
+    </th>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/JulSarmiento" target="_blank">
+          <img src="https://github.com/JulSarmiento.png" width="60">
+        </a><br>
+        <strong>Julieth Sarmiento</strong><br>
+        <span>Representante</span>
+      </td>
+      <td align="center">
+        <a href="https://github.com/alejojsjs14" target="_blank">
+          <img src="https://github.com/alejojsjs14.png" width="60">
+        </a><br>
+        <strong>Alejandro Molina</strong><br>
+        <span>Representante</span>
+      </td>
+      <td align="center">
+        <a href="https://github.com/" target="_blank">
+          <img src="https://github.com/octocat.png" width="60">
+        </a><br>
+        <strong>Jonathan Rodríguez</strong><br>
+        <span>Representante</span>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/criscamideas" target="_blank">
+          <img src="https://github.com/criscamideas.png" width="60">
+        </a><br>
+        <strong>Cristian Alzate</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/JuanMaa15" target="_blank">
+          <img src="https://github.com/JuanMaa15.png" width="60">
+        </a><br>
+        <strong>Juan M Henao</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/" target="_blank">
+          <img src="https://github.com/octocat.png" width="60">
+        </a><br>
+        <strong>Mauricio López</strong>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/Jacoblm49" target="_blank">
+          <img src="https://github.com/Jacoblm49.png" width="60">
+        </a><br>
+        <strong>Jacob López</strong><br>
+      </td>
+      <td align="center">
+        <a href="https://github.com/vera916developer" target="_blank">
+          <img src="https://github.com/vera916developer.png" width="60">
+        </a><br>
+        <strong>Esteban Toro</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/" target="_blank">
+          <img src="https://github.com/octocat.png" width="60">
+        </a><br>
+        <strong>David</strong><br>
+        <span>Practicante</span>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/jero345" target="_blank">
+          <img src="https://github.com/jero345.png" width="60">
+        </a><br>
+        <strong>Jerónimo Botero</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/wilmarRamirez" target="_blank">
+          <img src="https://github.com/wilmarRamirez.png" width="60">
+        </a><br>
+        <strong>Wilmar Ramirez</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/" target="_blank">
+          <img src="https://github.com/octocat.png" width="60">
+        </a><br>
+        <strong>Daniel</strong><br>
+        <span>Practicante</span>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/RamssCR" target="_blank">
+          <img src="https://github.com/RamssCR.png" width="60">
+        </a><br>
+        <strong>Ramses Pérez</strong>
+      </td>
+    </tr>
+  </tbody>
 </table>
