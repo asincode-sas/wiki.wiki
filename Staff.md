@@ -1,32 +1,90 @@
-# 👥 Equipo de Trabajo – Asincode S.A.S.
-El equipo de [Asincode S.A.S.](https://github.com/asincode-sas) está conformado por los siguientes integrantes:
+<div align="center">
+  <!-- Dirección General -->
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/aceballos15" target="_blank">
+          <img src="https://github.com/aceballos15.png" width="80">
+        </a><br>
+        <strong>Alex Ceballos</strong><br>
+        <span>Dirección General</span>
+      </td>
+      <td align="center" width="50%">
+        <a href="#" target="_blank">
+          <img src="https://github.com/octocat.png" width="80">
+        </a><br>
+        <strong>Sebastián</strong><br>
+        <span>Project Manager</span>
+      </td>
+    </tr>
+  </table>
+  <br>
 
-## 🎯 Director General
-- Alexander Ceballos Cardona [Aceballos15](https://github.com/Aceballos15)
+  <!-- Coordinadora -->
+  <a href="https://github.com/daniOsorioAlvarez" target="_blank">
+    <img src="https://github.com/daniOsorioAlvarez.png" width="80">
+  </a>
+  <br>
+  <strong>Daniela</strong><br>
+  <span>
+    Líder SCRUM Gestora de comunicaciones
+  </span>
 
-## 🧭 Líder Scrum y Gestora de Comunicaciones
-- Daniela Osorio Alvarez [daniOsorioAlvarez](https://github.com/daniOsorioAlvarez)
+  <br><br>
 
-## ⚙️ Equipo DevOps
-- Jerson Mosquera Pretelt [jemosdev](https://github.com/jemosdev)
+  <!-- Equipos -->
+  <table>
+    <tr>
+      <td align="center">
+        <h2>
+          <strong>Equipo Frontend</strong>
+        </h2>
 
-## 🖥️ Equipo Backend
-- Esteban Toro Vera [vera916developer](https://github.com/vera916developer)
-- Wilmar Ramirez Gil [wilmarRamirez](https://github.com/wilmarRamirez)
-- Alejandro Molina [Alejojsjs14](https://github.com/Alejojsjs14) (Representante del equipo)
-- Juan Manuel Henao García [JuanMaa15](https://github.com/JuanMaa15)
+        <div>
+          <a href="https://github.com/JulSarmiento" target="_blank">
+            <img src="https://github.com/JulSarmiento.png" width="60">
+          </a><br>
+          <strong>Julieth Sarmiento</strong><br>
+          <span>Representante Front</span>
+        </div>
+        
+        <br><br>
 
-## 🖥️ Equipo Frontend
-- Jacob [Jacoblm49](https://github.com/Jacoblm49)
-- Julieth Sarmiento [JulSarmiento](https://github.com/JulSarmiento) (Representante del equipo)
-- Jeronimo [jero345](https://github.com/jero345)
-- Cristian Alzate Ramirez [criscamideas](https://github.com/criscamideas)
-- Ramsés [RamssCR](https://github.com/RamssCR)
+        <div>
+          <a href="https://github.com/RamssCR" target="_blank">
+            <img src="https://github.com/RamssCR.png" width="60">
+          </a><br>
+          <strong>Ramses</strong>
+        </div>
+        
+        <br><br>
 
-## 🖥️ Equipo Producto Interno
-- Jonathan
-- Mauricio López [Mauricio López](https://github.com/MauroLope)
-- David
-- Daniel
+        <div>
+          <a href="https://github.com/criscamideas" target="_blank">
+            <img src="https://github.com/criscamideas.png" width="60">
+          </a><br>
+          <strong>Cristian Alzate</strong>
+        </div>
+        
+        <br><br>
 
-🔁 Los representantes de cada equipo se encargan de coordinar y facilitar la comunicación interna y externa de sus respectivos grupos.
+        <div>
+          <a href="https://github.com/jero345" target="_blank">
+            <img src="https://github.com/jero345.png" width="60">
+          </a><br>
+          <strong>Jerónimo</strong>
+        </div>
+        
+        <br><br>
+
+        <div>
+          <a href="https://github.com/Jacoblm49" target="_blank">
+            <img src="https://github.com/Jacoblm49.png" width="60">
+          </a><br>
+          <strong>Jacob</strong>
+          <span>Practicante</span>
+        </div>
+
+      </td>
+  </table>
+</div>
