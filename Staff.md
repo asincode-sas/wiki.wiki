@@ -124,7 +124,7 @@
           <a href="https://github.com/" target="_blank">
             <img src="https://github.com/octocat.png" width="60">
           </a><br>
-          <strong>David</strong>br
+          <strong>David</strong><br>
           <span>Practicante</span>
         </div>
         <br><br>
