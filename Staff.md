@@ -58,10 +58,10 @@
         <span>Representante</span>
       </td>
       <td align="center">
-        <a href="https://github.com/alejojsjs14" target="_blank">
-          <img src="https://github.com/alejojsjs14.png" width="60">
+        <a href="https://github.com/wilmarRamirez" target="_blank">
+          <img src="https://github.com/wilmarRamirez.png" width="60">
         </a><br>
-        <strong>Alejandro Molina</strong><br>
+        <strong>Wilmar Ramirez</strong><br>
         <span>Representante</span>
       </td>
       <td align="center">
@@ -121,10 +121,10 @@
         <strong>Jerónimo Botero</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/wilmarRamirez" target="_blank">
-          <img src="https://github.com/wilmarRamirez.png" width="60">
+        <a href="https://github.com/alejojsjs14" target="_blank">
+          <img src="https://github.com/alejojsjs14.png" width="60">
         </a><br>
-        <strong>Wilmar Ramirez</strong>
+        <strong>Alejandro Molina</strong>
       </td>
       <td align="center">
         <a href="https://github.com/DanielGomez23" target="_blank">
