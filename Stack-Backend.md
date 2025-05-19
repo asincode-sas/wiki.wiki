@@ -87,7 +87,56 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Express.
 }
 ```
 
-## 4. Buenas Prácticas
+### 3.3 .node-version
+
+`// .node-version`
+
+```javascript
+v22.xx.x
+```
+
+## 4. Variables de Entorno
+
+Las variables de entorno permiten gestionar de forma segura y flexible la configuración de la aplicación, sin necesidad de modificar el código fuente. Estas variables se almacenan generalmente en un archivo `.env`, el cual **no debe incluirse en el control de versiones**. Para facilitar la configuración inicial a otros desarrolladores, se recomienda incluir un archivo `.env.example` con las claves necesarias, dejando vacíos los valores sensibles.
+A continuación, se muestra un ejemplo con las variables requeridas por el backend:
+
+```markdown
+# ==========================
+#     BACKEND VARIABLES
+# ==========================
+
+# Activa o desactiva el modo debug en el backend
+DEBUG=true
+
+# Configuración de límites de solicitudes
+# Número máximo de solicitudes permitidas
+LIMIT_REQUESTS=100
+# Número máximo de solicitudes permitidas por segundo
+LIMIT_REQUESTS_PER_SECOND=10
+# Peso máximo acumulado de solicitudes
+LIMIT_WEIGHT=100
+
+# Configuración del JWT (autenticación)
+# Secreto usado para firmar los tokens
+JWT_SECRET="lorem ipsum"
+# Tiempo de expiración del token (ej. 1h, 30m, 2d)
+JWT_EXPIRES=1h
+
+# Configuración para integración con ZOHO
+ZOHO_APP=
+ZOHO_URL=
+
+# Configuración de la base de datos
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=segurocercano-dev
+DB_USER=
+DB_PASSWORD=
+```
+
+📝 Asegúrate de tener este contenido en un archivo `.env.example` dentro del proyecto. Cada desarrollador deberá duplicar este archivo como `.env` y completar los valores según su entorno local o de producción
+
+## 5. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 - Seguir las convenciones de codificación y documentación.
