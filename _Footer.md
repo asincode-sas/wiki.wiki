@@ -6,7 +6,11 @@
 - Editor/a responsable: [https://github.com/orgs/asincode-sas/teams/asincode-devops](Equipo DevOps)
 
 **📅 Última actualización:** Mayo 2025  
-**📄 Versión del documento:** v1 
+
+**📄 Versión del documento:** v1
+
 **📁 Documento relacionado:** 
+ 
+  - https://github.com/asincode-sas/wiki/wiki/Staff
 
 **© 2025 Asincode S.A.S — Todos los derechos reservados.**
