@@ -33,7 +33,6 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┣ 📂 .github
  ┃ ┗ 📂 workflows
  ┃ ┃ ┗ 📜 idle-prs.yaml
- ┃ ┃ ┗ 📜 idle-prs.yaml
  ┃ ┃ ┗ 📜 unit-tests.yaml
  ┣ 📂 .husky
  ┃ ┗ 📜 pre-commit
@@ -77,7 +76,6 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┃ ┣ 📂 views
  ┃ ┣ 📜 App.jsx
  ┃ ┣ 📜 router.jsx
- ┃ ┣ 📜 index.css
  ┃ ┣ 📜 main.jsx
  ┣ 📂 test
  ┃ ┗ 📜 setupTest.js
@@ -93,18 +91,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┣ 📜 .editorconfig
 ```
 
-### 3.1 Alias
-
-`// package.json`
-
-```json
-"imports": {
-  "@*": "./src/*",
-  "@test": "./test/*",
-}
-```
-
-### 3.2 Testing
+### 3.1 Testing
 
 `// package.json`
 
@@ -119,7 +106,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
 
 `// .node-version`
 
-```javascript
+```plaintext
 v22.xx.x
 ```
 
