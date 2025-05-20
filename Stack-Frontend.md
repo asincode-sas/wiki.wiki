@@ -91,9 +91,37 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
 }
 ```
 
-## 4. 📂 Reglas de Nomenclatura y Formato
+### 3.3 .node-version
 
-### 4.1. Nombres de Carpetas
+`// .node-version`
+
+```javascript
+v22.xx.x
+```
+
+## 4. Variables de Entorno
+
+Las variables de entorno permiten gestionar de forma segura y flexible la configuración de la aplicación, sin necesidad de modificar el código fuente. Estas variables se almacenan generalmente en un archivo `.env`, el cual **no debe incluirse en el control de versiones**. Para facilitar la configuración inicial a otros desarrolladores, se recomienda incluir un archivo `.env.example` con las claves necesarias, dejando vacíos los valores sensibles.
+A continuación, se muestra un ejemplo con las variables requeridas por el frontend:
+
+```markdown
+# ==========================
+#     FRONTEND VARIABLES
+# ==========================
+
+# Activa o desactiva el modo debug (útil en desarrollo)
+DEBUG=true
+
+# URL base del backend a consumir desde el front (ej. http://localhost:8000/api)
+VITE_BACKEND_URL=http://localhost:8000/api
+```
+
+📝 Asegúrate de tener este contenido en un archivo `.env.example` dentro del proyecto. Cada desarrollador deberá duplicar este archivo como `.env` y completar los valores según su entorno local o de producción
+
+
+## 5. 📂 Reglas de Nomenclatura y Formato
+
+### 5.1. Nombres de Carpetas
 ✅ **Formato:** kebab-case (minúsculas y separadas por guiones).
 
 #### 👍 Ejemplos Correctos:
@@ -114,7 +142,7 @@ UIComponents/   ❌ (sin kebab-case)
 ContextFiles/   ❌ (nombre muy largo)
 ```
 
-### 4.2. Nombres de Archivos
+### 5.2. Nombres de Archivos
 
 #### 💽 Componentes React (.jsx)
 
@@ -205,7 +233,7 @@ theme_colors.js  ❌ (no usar guiones bajos).
 support-channels.js  ❌ (no usar guiones).
 ```
 
-### 4.3. Idioma del Código y Comentarios
+### 5.3. Idioma del Código y Comentarios
 ✅ Todo el código y nombres de archivos deben estar en **inglés**.
 
 #### 👍 Ejemplos Correctos:
@@ -225,7 +253,7 @@ validarEntrada.js     ❌
 
 ⚠️ **Excepción:** Variables de entorno y documentación interna pueden estar en español si es necesario.
 
-### 4.4. Otros Estándares
+### 5.4. Otros Estándares
 
 ✅ **Comillas simples:** Se aplican comillas simples para strings o imports.
 
@@ -253,7 +281,7 @@ export const getValues = () => {
 - Uso de librerías como **i18n** para remover los textos fijos y garantizar soporte multilenguaje.
 
 
-### 🔢 4.4 Resumen de Nomenclatura
+### 🔢 5.4 Resumen de Nomenclatura
 ---
 
 | Tipo                  | Formato              | Ejemplo Correcto                   |
@@ -270,7 +298,7 @@ export const getValues = () => {
 
 ---
 
-## 5. Buenas Prácticas
+## 6. Buenas Prácticas
 
 - Mantener las dependencias actualizadas dentro de los límites establecidos.
 
