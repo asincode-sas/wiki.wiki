@@ -62,7 +62,7 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┃ ┃ ┃ ┗ 📂 stores
  ┃ ┃ ┃ ┃ ┗ 📜 store1.json
  ┃ ┃ ┃ ┃ ┗ 📜 store2.json
- ┃ ┃ ┃ ┗ 📂 generals.jsx
+ ┃ ┃ ┃ ┗ 📂 generals
  ┃ ┃ ┃ ┃ ┗ 📜 colors.js
  ┃ ┃ ┃ ┃ ┗ 📜 formGeneralData.json
  ┃ ┃ ┃ ┃ ┗ 📜 paymentMethods.json
