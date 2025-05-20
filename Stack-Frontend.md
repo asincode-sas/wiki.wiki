@@ -104,7 +104,7 @@ v22.xx.x
 Las variables de entorno permiten gestionar de forma segura y flexible la configuración de la aplicación, sin necesidad de modificar el código fuente. Estas variables se almacenan generalmente en un archivo `.env`, el cual **no debe incluirse en el control de versiones**. Para facilitar la configuración inicial a otros desarrolladores, se recomienda incluir un archivo `.env.example` con las claves necesarias, dejando vacíos los valores sensibles.
 A continuación, se muestra un ejemplo con las variables requeridas por el frontend:
 
-```markdown
+```dotenv
 # ==========================
 #     FRONTEND VARIABLES
 # ==========================
@@ -126,7 +126,7 @@ VITE_BACKEND_URL=http://localhost:8000/api
 
 #### 👍 Ejemplos Correctos:
 
-```
+```tree
 data/
 components/
 contexts/
@@ -259,7 +259,7 @@ validarEntrada.js     ❌
 
 ✅ **Exports:**
 
-```js
+```javascript
 export default InputGroups() {
   // cuando exportamos un único elemento en el archivo, como componentes.
 }
