@@ -78,13 +78,17 @@ export const useCalcularIVA = (monto) => {
 };
 ```
 
-Esto no necesita ser un hook, porque no tiene estado ni efectos. Se puede escribir como una simple función de utilidad:
+Esto no necesita ser un hook, porque no tiene estado ni efectos. Se puede escribir como una simple función de utilidad: 
+
+```javascript
+export const calcularIVA = (monto) => monto * 0.21;
+```
+
+Y debería ir en `~/src/utils/` o `~/src/services/` si es más complejo.
 
 🧠 Regla práctica:
 
 > Si tu "hook" no usa `useState`, `useEffect`, `useMemo`, `useContext`, etc., entonces no debería ser un hook. Probablemente sea solo una función.
-
-
 
 ## Uso de servicios
 
