@@ -44,15 +44,39 @@ Estructura de archivos y carpetas utilizadas en un proyecto basado en Vite, Reac
  ┃ ┣ 📂 assets
  ┃ ┃ ┗ 📜 react.svg
  ┃ ┣ 📂 components
+ ┃ ┃ ┗ 📂 ui
+ ┃ ┃ ┃ ┗ 📂 buttons
+ ┃ ┃ ┃ ┃ ┗ 📜 Button.jsx
+ ┃ ┃ ┃ ┗ 📂 titles
+ ┃ ┃ ┃ ┃ ┗ 📜 Title.jsx
+ ┃ ┃ ┃ ┗ 📂 inputs
+ ┃ ┃ ┃ ┃ ┗ 📜 InputText.jsx
+ ┃ ┃ ┃ ┃ ┗ 📜 InputSelect.jsx
+ ┃ ┃ ┗ 📂 header
+ ┃ ┃ ┃ ┗ 📜 Header.jsx
+ ┃ ┃ ┃ ┗ 📜 NavLinks.jsx
+ ┃ ┃ ┗ 📂 metaTags
+ ┃ ┃ ┃ ┗ 📜 MetaTags.jsx
  ┃ ┣ 📂 contexts
+ ┃ ┣ 📂 data
+ ┃ ┃ ┃ ┗ 📂 stores
+ ┃ ┃ ┃ ┃ ┗ 📜 store1.json
+ ┃ ┃ ┃ ┃ ┗ 📜 store2.json
+ ┃ ┃ ┃ ┗ 📂 generals.jsx
+ ┃ ┃ ┃ ┃ ┗ 📜 colors.js
+ ┃ ┃ ┃ ┃ ┗ 📜 formGeneralData.json
+ ┃ ┃ ┃ ┃ ┗ 📜 paymentMethods.json
  ┃ ┣ 📂 hooks
  ┃ ┣ 📂 layouts
  ┃ ┣ 📂 plugins
+ ┃ ┃ ┗ 📜 axios.js
+ ┃ ┃ ┗ 📜 i18n.js
  ┃ ┣ 📂 providers
  ┃ ┣ 📂 services
  ┃ ┣ 📂 utils
  ┃ ┣ 📂 views
  ┃ ┣ 📜 App.jsx
+ ┃ ┣ 📜 router.jsx
  ┃ ┣ 📜 index.css
  ┃ ┣ 📜 main.jsx
  ┣ 📂 test
@@ -128,18 +152,18 @@ VITE_BACKEND_URL=http://localhost:8000/api
 
 ```tree
 data/
-components/
-contexts/
-providers/
-ui/
+./src/components/
+./src/components/ui/
+./src/contexts/
+./src/providers/
 ```
 
 #### ❌ Evitar:
 
 ```
-Components/     ❌ (mayúscula innecesaria)
-UIComponents/   ❌ (sin kebab-case)
-ContextFiles/   ❌ (nombre muy largo)
+./src/Components/     ❌ (mayúscula innecesaria)
+./src/UI-Components/   ❌ (sin kebab-case)
+./src/contextFilesForTheProject/   ❌ (nombre muy largo)
 ```
 
 ### 5.2. Nombres de Archivos
