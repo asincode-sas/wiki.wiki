@@ -141,6 +141,7 @@ VITE_BACKEND_URL=http://localhost:8000/api
 data/
 ./src/components/
 ./src/components/ui/
+./src/components/product-card/
 ./src/contexts/
 ./src/providers/
 ```
@@ -149,7 +150,7 @@ data/
 
 ```
 ./src/Components/     ❌ (mayúscula innecesaria)
-./src/UI-Components/   ❌ (sin kebab-case)
+./src/UIComponents/   ❌ (sin kebab-case)
 ./src/contextFilesForTheProject/   ❌ (nombre muy largo)
 ```
 
