@@ -1,14 +1,14 @@
-# Control de Cambios
+# 📝 Control de Cambios
 
 Esta sección establece los lineamientos para mantener un historial de cambios claro, consistente y de alta calidad en el repositorio, asegurando la trazabilidad y mantenibilidad del código.
 
-## Commits
+## ✅ Commits
 
 - Se debe realizar **al menos un commit diario** durante el desarrollo activo.
 - Cada commit debe seguir la convención establecida en la sección [Flujo de ramas con git](https://github.com/asincode-sas/wiki/wiki/Flujo-de-ramas-con-git)
 - Se recomienda que cada commit represente un cambio lógico y autocontenible.
 
-## Pull Requests (PR)
+## 🔄 Pull Requests (PR)
 
 Todo Pull Request debe cumplir con los siguientes requisitos para ser considerado para revisión:
 
@@ -17,7 +17,7 @@ Todo Pull Request debe cumplir con los siguientes requisitos para ser considerad
 - El PR debe alcanzar un **mínimo de 90% de coverage** de pruebas.
 - El código debe compilar correctamente y pasar todas las pruebas existentes antes de ser enviado a revisión.
 
-## Estructura de pruebas
+## 🧪 Estructura de pruebas
 
 - Todas las pruebas deben ubicarse dentro de la carpeta raíz `test/`.
 - Se recomienda seguir una estructura que refleje los módulos de la aplicación. Ejemplo:
@@ -40,7 +40,7 @@ Las pruebas deben ser:
 
 Se recomienda usar herramientas de cobertura para verificar el porcentaje alcanzado.
 
-# Notas
+# 📌 Notas
 
 - Si tu proyecto aún no cuenta con la estructura de carpetas necesaria para las pruebas o la configuración básica, **siéntete libre de realizar los ajustes correspondientes**.
 
