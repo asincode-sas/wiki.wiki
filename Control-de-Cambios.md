@@ -5,7 +5,7 @@ Esta sección establece los lineamientos para mantener un historial de cambios c
 ## Commits
 
 - Se debe realizar **al menos un commit diario** durante el desarrollo activo.
-- Cada commit debe seguir la convención establecida en la sección ***Flujo de ramas con git***.
+- Cada commit debe seguir la convención establecida en la sección ***[Flujo de ramas con git](https://github.com/asincode-sas/wiki/wiki/Flujo-de-ramas-con-git)***.
 - Se recomienda que cada commit represente un cambio lógico y autocontenible.
 
 ## Pull Requests (PR)
