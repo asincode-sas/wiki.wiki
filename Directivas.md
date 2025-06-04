@@ -15,4 +15,4 @@ Particularmente, no se permite el uso de la librería node-cron ni similares con
 
 # 🛑 Control de Ramas
 * Está terminantemente prohibido hacer commits directos a las ramas `main` y `develop`.
-Todo cambio debe pasar por el flujo de Pull Request, con revisión y validación de pruebas, conforme a las políticas definidas en la sección de Control de Cambios.
+Todo cambio debe pasar por el flujo de Pull Request, con revisión y validación de pruebas, conforme a las políticas definidas en la sección de [Control de Cambios](https://github.com/asincode-sas/wiki/wiki/Control-de-Cambios).
