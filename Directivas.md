@@ -1,5 +1,5 @@
 # 📚 Directivas
-Esta sección establece reglas fundamentales para garantizar la seguridad, consistencia y eficiencia en el desarrollo del proyecto. El incumplimiento de estas directivas puede conllevar a la reversión de cambios, bloqueo de ramas y/o llamados de atención parte del equipo responsable.
+Esta sección establece reglas fundamentales para garantizar la seguridad, consistencia y eficiencia en el desarrollo del proyecto. El incumplimiento de estas directivas puede conllevar a la reversión de cambios, bloqueo de ramas, llamados de atención o sanciones por parte del equipo responsable.
 
 # 🚫 Restricciones de Consumo de API
 * Está prohibido el consumo directo de la API de Zoho desde el frontend.
