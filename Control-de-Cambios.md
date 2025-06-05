@@ -17,6 +17,47 @@ Todo Pull Request debe cumplir con los siguientes requisitos para ser considerad
 - El PR debe alcanzar un **mínimo de 90% de coverage** de pruebas.
 - El código debe compilar correctamente y pasar todas las pruebas existentes antes de ser enviado a revisión.
 
+# 🚑 Hotfix
+
+Un hotfix es una rama especial utilizada para corregir rápidamente errores críticos detectados en la versión de producción del software. Su propósito es garantizar la estabilidad del sistema sin esperar al próximo ciclo de desarrollo.
+
+📌 **Lineamientos para Hotfix**
+
+- Las ramas hotfix se derivan directamente de `main`.
+- Una vez resuelto el error, deben fusionarse tanto en:  
+  - La rama principal `main` (para ser desplegado en producción).
+  - La rama de desarrollo `develop` (para mantener la consistencia del historial).
+
+Todo **hotfix** debe:
+
+- Estar autorizado previamente por Dirección.
+- Incluir una etiqueta de versión al momento de la fusión en `main`.
+- Ser probado adecuadamente antes del despliegue.
+- Se debe asegurar que el cambio no afecte otras funcionalidades.
+
+✅ Ejemplo del flujo:
+```bash
+git checkout main
+git pull
+git checkout -b hotfix/correccion-critica
+
+# Realizar los cambios necesarios, confirmar con Dirección
+git commit -m "hotfix: corrige error crítico en autenticación"
+git push origin hotfix/correccion-critica
+
+# Merge a main y etiquetado
+git checkout main
+git merge hotfix/correccion-critica
+git tag -a v1.0.1 -m "Hotfix: corrección de error crítico"
+git push origin main --tags
+
+# Merge a develop
+git checkout develop
+git pull
+git merge hotfix/correccion-critica
+git push origin develop
+```
+
 ## 🧪 Estructura de pruebas
 
 - Todas las pruebas deben ubicarse dentro de la carpeta raíz `test/`.
