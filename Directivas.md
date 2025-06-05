@@ -83,8 +83,22 @@ git push origin main  # ❌ Esto está terminantemente prohibido
 
 # 🧾 Convención de nombres de variables
 
-* Los nombres de variables deben ser claros, precisos y representativos del valor o propósito que almacenan.
-* Se debe evitar la redundancia semántica, como por ejemplo `userUsuario` o `dataInformacion`.
-* Se deben evitar sufijos innecesarios o repetitivos, como `listArray`, `flagBoolean`, o `nameString`.
+* Los nombres de variables deben ser claros y precisos.
+* Se debe evitar el uso de sufijos redundantes o términos innecesarios.
 
-El uso de nombres adecuados mejora la legibilidad, facilita el mantenimiento y reduce errores durante el desarrollo y revisión del código.
+✅ Correcto:
+```bash
+const cantidadUsuarios = 5;
+const nombreCliente = "Juan";
+const fechaNacimiento = "1990-01-01";
+const productosActivos = ["item1", "item2"];
+```
+
+❌ Incorrecto:
+```bash
+const usuariosCantidad = 5; // Inversión innecesaria de orden lógico
+const clienteNombreVariable = "Juan"; // Redundante
+const fechaNacimientoDate = "1990-01-01"; // Sufijo innecesario
+const listaDeProductosActivosArray = ["item1", "item2"]; // Doble redundancia
+```
+
