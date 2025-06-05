@@ -88,10 +88,10 @@ git push origin main  # ❌ Esto está terminantemente prohibido
 
 ✅ Correcto:
 ```bash
-const cantidadUsuarios = 5;
-const nombreCliente = "Juan";
-const fechaNacimiento = "1990-01-01";
-const productosActivos = ["item1", "item2"];
+const cantidad = 5;
+const nombre = "Juan";
+const fecha = "1990-01-01";
+const productos = ["item1", "item2"];
 ```
 
 ❌ Incorrecto:
