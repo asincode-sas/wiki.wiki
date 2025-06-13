@@ -97,7 +97,10 @@ v22.xx.x
 
 ## 4. Variables de Entorno
 
-Las variables de entorno permiten gestionar de forma segura y flexible la configuración de la aplicación, sin necesidad de modificar el código fuente. Estas variables se almacenan generalmente en un archivo `.env`, el cual **no debe incluirse en el control de versiones**. Para facilitar la configuración inicial a otros desarrolladores, se recomienda incluir un archivo `.env.example` con las claves necesarias, dejando vacíos los valores sensibles.
+La aplicación utiliza variables de entorno para definir su configuración en los distintos entornos (desarrollo, pruebas, producción). Estas variables permiten ajustar comportamientos sin necesidad de modificar el código fuente.
+
+Por seguridad, el archivo `.env` **no debe versionarse**. En su lugar, se incluye un archivo `.env.example` que lista las variables requeridas, con los valores sensibles en blanco, para facilitar la configuración inicial del entorno local.
+
 A continuación, se muestra un ejemplo con las variables requeridas por el backend:
 
 ```markdown
@@ -124,7 +127,7 @@ JWT_EXPIRES=1h
 
 # Configuración para integración con ZOHO
 ZOHO_APP=
-ZOHO_URL=
+ZOHO_API_URL=
 
 # Configuración de la base de datos
 DB_HOST=localhost
@@ -134,7 +137,46 @@ DB_USER=
 DB_PASSWORD=
 ```
 
-📝 Asegúrate de tener este contenido en un archivo `.env.example` dentro del proyecto. Cada desarrollador deberá duplicar este archivo como `.env` y completar los valores según su entorno local o de producción
+### 4.1 📌 Reglas generales de nomenclatura
+
+#### Formato:
+
+- Siempre en mayúsculas.
+- Separación de palabras con guion bajo (_).
+- Alfabeto ASCII básico (sin tildes, ñ, etc).
+
+#### Prefijos:
+
+- Usar prefijos relacionados al proveedor, contexto o servicio si aplica.
+
+#### Dominio de aplicación:
+
+- Las variables deben ser descriptivas, reflejando su propósito:
+- ZOHO_API_URL (URL base de ZOHO)
+- WOMPI_API_URL (URL base de Wompi)
+- BD_NAME (nombre de la base de datos)
+- JWT_EXPIRES (tiempo de expiración del token JWT)
+
+#### Evitar palabras genéricas:
+- Ejemplos a evitar: USER, PASSWORD, TOKEN.
+- Mejor: DB_USER, JWT_SECRET, API_TOKEN.
+
+### 4.2 📌 Buenas prácticas adicionales con el uso de variables de entorno
+
+- Documentar siempre el uso de cada variable.
+- Validar las variables en el arranque de la aplicación.
+- Centralizar su carga (por ejemplo: `config/env.config.js`).
+
+Nunca versionar archivos .env con datos reales en el repositorio.
+
+Ofrecer plantillas de ejemplo: .env.example.
+
+### 4.3 🔒 Seguridad en el manejo de variables de entorno
+
+- Las variables sensibles (tokens, claves secretas) deben ser almacenadas de forma segura (Vault, Secret Manager, etc).
+- Evitar exponerlas en logs o errores.
+
+> 📝 Asegúrate de tener este contenido en un archivo `.env.example` dentro del proyecto. Cada desarrollador deberá duplicar este archivo como `.env` y completar los valores según su entorno local o de producción
 
 ## 5. Buenas Prácticas
 
