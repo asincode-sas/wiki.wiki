@@ -5,10 +5,6 @@
 - Área responsable: Dirección TI & DevOps
 - Editor/a responsable: [Equipo DevOps](https://github.com/orgs/asincode-sas/teams/asincode-devops)
 
-**📅 Última actualización:** Mayo 2025  
-
-**📄 Versión del documento:** v1
-
 **📁 Documento relacionado:** 
  
   - [Organigrama](https://github.com/asincode-sas/wiki/wiki/Staff)
