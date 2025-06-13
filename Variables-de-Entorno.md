@@ -30,7 +30,14 @@ Las variables deben ser descriptivas, reflejando su propósito:
 - Ejemplos a evitar: USER, PASSWORD, TOKEN.
 - Mejor: DB_USER, JWT_SECRET, API_TOKEN.
 
-### 📌 Buenas prácticas adicionales con el uso de variables de entorno
+### 🔒 Seguridad en el manejo de variables de entorno
+
+- Las variables sensibles (tokens, claves secretas) deben ser almacenadas de forma segura (Vault, Secret Manager, etc).
+- Evitar exponerlas en logs o errores.
+
+> 📝 Asegúrate de tener este contenido en un archivo `.env.example` dentro del proyecto. Cada desarrollador deberá duplicar este archivo como `.env` y completar los valores según su entorno local o de producción
+
+## 📌 Buenas prácticas adicionales con el uso de variables de entorno
 
 - Documentar siempre el uso de cada variable.
 - Validar las variables en el arranque de la aplicación.
