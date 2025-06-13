@@ -86,3 +86,5 @@ Se recomienda usar herramientas de cobertura para verificar el porcentaje alcanz
 - Si tu proyecto aún no cuenta con la estructura de carpetas necesaria para las pruebas o la configuración básica, **siéntete libre de realizar los ajustes correspondientes**.
 
 - Los pull requests que no cumplan con estos estándares podrán ser **rechazados automáticamente sin revisión previa**, salvo aquellos que hayan sido exceptuados con antelación.
+
+- Los nombres de las ramas son únicos y no deben reusarse una vez hayan sido mezclados
