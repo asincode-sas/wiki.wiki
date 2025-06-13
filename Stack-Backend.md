@@ -97,9 +97,7 @@ v22.xx.x
 
 ## 4. Variables de Entorno
 
-La aplicación utiliza variables de entorno para definir su configuración en los distintos entornos (desarrollo, pruebas, producción). Estas variables permiten ajustar comportamientos sin necesidad de modificar el código fuente.
-
-Por seguridad, el archivo `.env` **no debe versionarse**. En su lugar, se incluye un archivo `.env.example` que lista las variables requeridas, con los valores sensibles en blanco, para facilitar la configuración inicial del entorno local.
+> Las variables de entorno deben cumplir con las características definidas sección [variables de entorno](https://github.com/asincode-sas/wiki/wiki/Variables-de-Entorno)
 
 A continuación, se muestra un ejemplo con las variables requeridas por el backend:
 
@@ -127,7 +125,7 @@ JWT_EXPIRES=1h
 
 # Configuración para integración con ZOHO
 ZOHO_APP=
-ZOHO_API_URL=
+ZOHO_URL=
 
 # Configuración de la base de datos
 DB_HOST=localhost
@@ -136,40 +134,6 @@ DB_NAME=segurocercano-dev
 DB_USER=
 DB_PASSWORD=
 ```
-
-### 4.1 📌 Reglas generales de nomenclatura
-
-#### Formato:
-
-- Siempre en mayúsculas.
-- Separación de palabras con guion bajo (_).
-- Alfabeto ASCII básico (sin tildes, ñ, etc).
-
-#### Prefijos:
-
-- Usar prefijos relacionados al proveedor, contexto o servicio si aplica.
-
-#### Dominio de aplicación:
-
-- Las variables deben ser descriptivas, reflejando su propósito:
-- ZOHO_API_URL (URL base de ZOHO)
-- WOMPI_API_URL (URL base de Wompi)
-- BD_NAME (nombre de la base de datos)
-- JWT_EXPIRES (tiempo de expiración del token JWT)
-
-#### Evitar palabras genéricas:
-- Ejemplos a evitar: USER, PASSWORD, TOKEN.
-- Mejor: DB_USER, JWT_SECRET, API_TOKEN.
-
-### 4.2 📌 Buenas prácticas adicionales con el uso de variables de entorno
-
-- Documentar siempre el uso de cada variable.
-- Validar las variables en el arranque de la aplicación.
-- Centralizar su carga (por ejemplo: `config/env.config.js`).
-
-Nunca versionar archivos .env con datos reales en el repositorio.
-
-Ofrecer plantillas de ejemplo: .env.example.
 
 ### 4.3 🔒 Seguridad en el manejo de variables de entorno
 
