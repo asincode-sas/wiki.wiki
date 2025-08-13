@@ -74,10 +74,10 @@
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/criscamideas" target="_blank">
-          <img src="https://github.com/criscamideas.png" width="60">
+        <a href="https://github.com/RamssCR" target="_blank">
+          <img src="https://github.com/RamssCR.png" width="60">
         </a><br>
-        <strong>Cristian Alzate</strong>
+        <strong>Ramses Pérez</strong>
       </td>
       <td align="center">
         <a href="https://github.com/JuanMaa15" target="_blank">
@@ -132,14 +132,6 @@
         </a><br>
         <strong>Daniel Marin</strong><br>
         <span>Practicante</span>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/RamssCR" target="_blank">
-          <img src="https://github.com/RamssCR.png" width="60">
-        </a><br>
-        <strong>Ramses Pérez</strong>
       </td>
     </tr>
   </tbody>
