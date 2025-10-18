@@ -51,10 +51,10 @@
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://github.com/JulSarmiento" target="_blank">
-          <img src="https://github.com/JulSarmiento.png" width="60">
+        <a href="https://github.com/RamssCR" target="_blank">
+          <img src="https://github.com/RamssCR.png" width="60">
         </a><br>
-        <strong>Julieth Sarmiento</strong><br>
+        <strong>Ramses Pérez</strong><br>
         <span>Representante</span>
       </td>
       <td align="center">
@@ -74,16 +74,16 @@
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/RamssCR" target="_blank">
-          <img src="https://github.com/RamssCR.png" width="60">
+        <a href="https://github.com/jero345" target="_blank">
+          <img src="https://github.com/jero345.png" width="60">
         </a><br>
-        <strong>Ramses Pérez</strong>
+        <strong>Jerónimo Botero</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/JuanMaa15" target="_blank">
-          <img src="https://github.com/JuanMaa15.png" width="60">
+        <a href="https://github.com/alejojsjs14" target="_blank">
+          <img src="https://github.com/alejojsjs14.png" width="60">
         </a><br>
-        <strong>Juan M Henao</strong>
+        <strong>Alejandro Molina</strong>
       </td>
       <td align="center">
         <a href="https://github.com/MauroLope" target="_blank">
@@ -100,38 +100,32 @@
         <strong>Jacob López</strong><br>
       </td>
       <td align="center">
-        <a href="https://github.com/vera916developer" target="_blank">
-          <img src="https://github.com/vera916developer.png" width="60">
+        <a href="https://github.com/DavidQRy" target="_blank">
+          <img src="https://github.com/DavidQRy.png" width="60">
         </a><br>
-        <strong>Esteban Toro</strong>
+        <strong>David Quintero</strong><br>
       </td>
       <td align="center">
         <a href="https://github.com/DavidQRy" target="_blank">
           <img src="https://github.com/DavidQRy.png" width="60">
         </a><br>
         <strong>David Quintero</strong><br>
-        <span>Practicante</span>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/jero345" target="_blank">
-          <img src="https://github.com/jero345.png" width="60">
-        </a><br>
-        <strong>Jerónimo Botero</strong>
-      </td>
-      <td align="center">
-        <a href="https://github.com/alejojsjs14" target="_blank">
-          <img src="https://github.com/alejojsjs14.png" width="60">
-        </a><br>
-        <strong>Alejandro Molina</strong>
       </td>
       <td align="center">
         <a href="https://github.com/DanielGomez23" target="_blank">
           <img src="https://github.com/DanielGomez23.png" width="60">
         </a><br>
         <strong>Daniel Marin</strong><br>
-        <span>Practicante</span>
+      </td>
+      <td align="center">
+        <a href="https://github.com/DanielGomez23" target="_blank">
+          <img src="https://github.com/DanielGomez23.png" width="60">
+        </a><br>
+        <strong>Daniel Marin</strong><br>
       </td>
     </tr>
   </tbody>
