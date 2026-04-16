@@ -36,6 +36,20 @@ Ajusta calidad al 70–80 % para web.
 
 Dimensiones y responsive
 
+## Colores
+Se estandarizará el formato OKLCH para definición de colores por sobre RGB(A), HEX y HSL, ya que tienen mejor contraste, mejor captura de tonos y es el formato que TailwindCSS 4 maneja actualmente.
+
+```CSS
+/* Agregando un color azul como acento */
+--primary-accent: rgb(7, 109, 218); /* ❌ RGB(A) */
+--primary-accent: #076dda; /* ❌ HEX */
+--primary-accent: hsl(211, 94%, 44%); /* ❌ HSL */
+--primary-accent: oklch(54.828% 0.18611 256.334); /* ✅ OKLCH */
+```
+
+> [!TIP]
+> Visual Studio Code tiene un plugin "Color Picker" que cambia el formato de color al deseado por el usuario.
+
 ## Iconos SVG
 
 No requieren dimensiones fijas: usa w-6 h-6 (Tailwind) o define en el elemento (width, height).
