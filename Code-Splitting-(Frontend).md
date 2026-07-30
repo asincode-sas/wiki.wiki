@@ -76,7 +76,7 @@ export const Home = () => {
   return (
     <div>
       <header className="w-full flex items-center justify-between">
-        <img src="/imgs/logo.svg" alt="Company Logo">
+        <img src="/imgs/logo.svg" alt="Company Logo" />
         <section className="relative">
           <button type="button" onClick={toggle}>
             {isOpen ? 'Cerrar' : 'Abrir'} carrito
@@ -114,7 +114,7 @@ aprovechando promesas directamente en el markup.
 
 <div>
   <header className="w-full flex items-center justify-between">
-    <img src="/imgs/logo.svg" alt="Company Logo">
+    <img src="/imgs/logo.svg" alt="Company Logo" />
     <section className="relative">
       <button type="button" onclick={toggle}>
         {isOpen ? 'Cerrar' : 'Abrir'} carrito
