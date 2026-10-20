@@ -139,3 +139,99 @@ Realizar una página web que muestre lo siguiente:
 #### Artículos recomendados:
 - [¿Qué es la carga diferida?](https://www.cloudflare.com/es-es/learning/performance/what-is-lazy-loading/) de [Cloudflare](https://www.cloudflare.com/es-es/)
 - [La etiqueta HTML \<picture\>](https://lenguajehtml.com/html/multimedia/etiqueta-html-picture/) de [LenguajeHTML.com](https://lenguajehtml.com/)
+
+## CSS
+
+### Módulo 0 - Conceptos
+- ¿Qué es CSS?
+- ¿Qué es CSS3?
+- ¿Qué son estilos en línea o "inline" y por qué se recomieda CSS como alternativa?
+- Estilos internos con la etiqueta `style`.
+- Estilos externos con hojas de estilo.
+- ¿Cómo enlazar una hoja de estilos CSS a un archivo HTML?
+
+#### Artículos recomendados:
+- [¿Qué es CSS?](https://lenguajecss.com/css/introduccion/que-es-css/) de [LenguajeCSS.com](https://lenguajecss.com/)
+- [¿Cómo usar CSS?](https://lenguajecss.com/css/introduccion/como-usar-css/) de [LenguajeCSS.com](https://lenguajecss.com/)
+- [¿Qué es el Box Model?](https://codigofacilito.com/articulos/que-es-el-box-model) de [códigofacilito](https://codigofacilito.com/)
+
+### Módulo I - Sintaxis Básica
+- Selectores de elemento (`div`, `h1`,...), de clase (`.my-class`) y de identificación (`#my-identifier`)
+- Jerarquía de prioridad de selectores en CSS.
+- Selectores, propiedades y valores.
+
+#### Actividad recomendada:
+- Apréndete las propiedades y valores más comunes para estilos de CSS.
+
+#### Recursos recomendados:
+- [Tabla de Todas las Propiedades y Valores de CSS](https://www.eniun.com/resumen-tabla-propiedades-css-valores/)
+
+#### Videos recomendados:
+- [CREAR PAGINA WEB SENCILLA EN 10 MINUTOS con HTML y CSS](https://youtu.be/T8Zt2bpiPjo?si=apVg3Wv96R4DfbJL) de [Todo de Todo](https://youtube.com/@ricardacho?si=PCS0dl_rTzzgtV10)
+
+### Módulo II - Selectores: Uso y Jerarquía
+- Combinación de selectores:
+  - Selector descendiente (`div p`)
+  - Selector hijo (`div > p`)
+  - Selector hermano adyacente (`h1 + p`)
+  - Selector hermano general (`h1 ~ p`)
+- Pseudoclases (`:hover`, `:focus`, `:active`,...) y pseudoclases funcionales (`:is()`, `:not()`, `:nth-child()`).
+- Pseudoelementos (`::before`, `::after`, `::first-letter`,...).
+- Selectores de tipo atributo (`[type="text"]`)
+- Herencia de propiedades: Qué propiedades se heredan en la jerarquía de elementos vs. Los que no.
+
+#### Videos recomendados:
+- [Tipos de selectores en CSS](https://youtu.be/SlD7lK8oTPU?si=e-DCUFGFJRCEOOfD) de [Dorian Designs](https://youtube.com/@doriandesings?si=8DSl4DykqqtkSFkl)
+
+### Módulo III - Sistema de Capas y Posicionamiento
+- La propiedad `display`.
+- `Flexbox`.
+- `Grid`.
+- Posicionamiento con `position`.
+- Manejo de posición de capas usando `z-index`.
+
+#### Videos recomendados:
+- [Flex vs Grid | Qué diferencias hay y cuándo deberías usarlos](https://youtu.be/QREH7NikoB0?si=eiUF1dfEZfPXeZjw) de [Garaje de ideas | Tech](https://youtube.com/@garajedeideas?si=ralWN80uUmkqPdvS)
+- [CSS Grid vs Flexbox - Cuando usar uno u otro.](https://youtu.be/6qko7Nbe8YA?si=5UhGtDEHq2jq31pB) de [FalconMasters](https://youtube.com/@falconmasters?si=ttFCBD0CTLYy7JiW)
+
+### Módulo IV - Propiedades y Unidades
+- Unidades de CSS
+  - Unidades absolutas (`px`)
+  - Unidades relativas a la fuente (`rem`, `em`)
+  - Unidades relativas al viewport (`vh`, `vw`, `dvh`)
+  - Funciones matemáticas (`calc()`, `clamp()`, `min()`, `max()`)
+- Aprende sobre los sistemas de colores en CSS (`RGB`, `HEX`, `HSL`) y sistemas de colores modernos como `OKLCH` (el estándar actual).
+- Aprende a integrar tipografías de diferentes servicios como [Google Fonts](https://fonts.google.com/).
+- Aprende sobre `font-fize`, `line-height`, `letter-spacing` y alineación de texto.
+
+### Módulo V - Fondos y Efectos Visuales
+- Gradientes lineales y radiales.
+- Sombra de caja (`box-shadow`) y sombra de texto (`text-shadow`).
+- `border-radius`, outlines, opacidad vs. canales alfa.
+- Cambios suaves de estado con la propiedad `transition`.
+- Alteraciones geométricas con `transform`.
+
+### Módulo VI - Media Queries
+- ¿Qué son las Media Queries en CSS?
+- ¿Qué es un breakpoint?
+- ¿Cuál es el estándar de breakpoints en una aplicación web?
+- Creando una Media Query con `@media`.
+
+#### Videos recomendados:
+- [Aprende Media Queries en CSS | Responsive Design](https://youtu.be/yneuaVjotO8?si=OcND1-X-PY91IY3m) de [AlexCG Design](https://youtube.com/@alexcgdesign?si=z1q2L7T9TY-ffn5x)
+
+#### Actividad recomendada
+- Realizar un componente web con animaciones y adaptado a al menos 3 breakpoints (Celular, Tablet, Laptop).
+
+> [!NOTE]
+> **Frontend Mentor** es una página enfocada a retos frontend. [Aquí](https://www.frontendmentor.io/challenges?difficulty=1%2C2&format=design&languages=CSS&type=free) encontrarás retos filtrados para principiantes y juniors con conocimiento en HTML5 y CSS3. Puedes esperar a terminar el módulo VI o empezar un reto directamente.
+
+### Módulo VII - CSS Avanzado
+- Variables en CSS.
+- Indentación nativa.
+- Media Queries a nivel de contenedor.
+- Animaciones.
+- Optimización de rendimiento.
+
+#### Video extra:
+- [Programa la Página Principal de YouTube con HTML, CSS Flexbox y GRID](https://youtu.be/KWmMzM7tHGY?si=3pvnhN6StY5IU50f) de [FalconMasters](https://youtube.com/@falconmasters?si=ttFCBD0CTLYy7JiW)
