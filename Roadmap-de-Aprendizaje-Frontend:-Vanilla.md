@@ -233,5 +233,224 @@ Realizar una página web que muestre lo siguiente:
 - Animaciones.
 - Optimización de rendimiento.
 
-#### Video extra:
+#### Videos extra:
+- [Cómo Crear una Página Web COMPLETA con HTML y CSS desde cero | No Frameworks Full Responsive](https://youtu.be/8-RC-Q7Wtzc?si=jAMhzDffx_ePMMWx) de [deivchoi](https://youtube.com/@deivchoi?si=sXyUKn0VDaactb8i)
 - [Programa la Página Principal de YouTube con HTML, CSS Flexbox y GRID](https://youtu.be/KWmMzM7tHGY?si=3pvnhN6StY5IU50f) de [FalconMasters](https://youtube.com/@falconmasters?si=ttFCBD0CTLYy7JiW)
+
+## JavaScript
+
+### Módulo 0 - Conceptos
+- ¿Qué es un lenguaje de programación?
+- Diferencias entre un lenguaje de programación compilado e interpretado.
+- ¿Qué es JavaScript?
+- ¿Por qué se le conoce a JavaScript como ECMAScript?
+- ¿Qué es ECMAScript 6 (o ES6)?
+- ¿Qué navegadores soportan ES6?
+- ¿Qué es un runtime en programación?
+- ¿Cuántos runtimes tiene JS en el navegador?
+
+#### Artículos recomendados:
+- [Lenguajes de programación interpretados vs compilados: ¿Cuál es la diferencia?](https://www.freecodecamp.org/espanol/news/lenguajes-compilados-vs-interpretados/) de [freeCodeCamp](https://www.freecodecamp.org/)
+- [La especificación ECMAScript](https://lenguajejs.com/javascript/introduccion/ecmascript/) de [LenguageJS.com](https://lenguajejs.com)
+- [Runtime en­vi­ro­n­me­nt: ¿qué es un sistema en tiempo de ejecución?](https://www.ionos.com/es-us/digitalguide/paginas-web/desarrollo-web/que-es-un-runtime-environment/) de [IONOS](https://www.ionos.com/es-us)
+
+### Módulo I - Sintaxis Básica: Definición de Datos
+- ¿Qué es una variable?
+- ¿Cómo definir una variable en JS?
+- ¿Cómo reasignar un valor a una variable?
+- Aprende sobre `var` y por qué evitarlo en el desarrollo web moderno.
+- ¿Qué es una constante?
+- ¿Cómo definir una constante en JS?
+- ¿Qué es un tipo de dato?
+- ¿Cuáles son los tipos de datos que tiene JS?
+- Diferencia entre `null` y `undefined`.
+- Tipos especiales de JavaScript como `NaN`.
+
+#### Videos recomendados:
+- [¿Cuál es la DIFERENCIA ENTRE VAR, LET y CONST en JS?](https://youtu.be/a8SJJPvkGIE?si=lJsEfHPByRqQ-VmN) de [TodoCode](https://youtube.com/@todocode?si=NbEsclC-h5e4oGfM)
+- [Entiende y Domina todas las Estructuras y Tipos de Datos en JavaScript](https://youtu.be/baDdsQ4aw4o?si=13t3gFhNPuFIPePX) de [midulive](https://youtube.com/@midulive?si=CKbss_Fc44rmTu6p)
+
+### Módulo II - Expresiones de una Variable/Constante
+- ¿Qué es una expresión en programación y en el contexto de JavaScript?
+- ¿Cuáles son los operadores matemáticos en JS?
+- Template Strings en JS. (ES6)
+- ¿Qué es la coerción de tipos en programación y en el contexto de JavaScript?
+- ¿Qué es el parseo en programación y en el contexto de JavaScript?
+- ¿Qué funciones tiene JavaScript para parsear tipos de datos?
+
+### Módulo III - Control de Flujo: Condiciones
+- ¿Qué es una condición en programación?
+- ¿Qué es una condicional en programación?
+- ¿Qué es un operador lógico y cómo se usan dentro de una condición?
+- ¿Cúantos operadores lógicos tiene JS?
+- Diferencia entre el operador lógico de comparación `==` y `===`.
+- Aprende sobre el condicional `if`.
+- Aprende sobre el condicional `else`.
+- Aprende a unir más condiciones con `else if`.
+- Aprende sobre el condicional `switch` y qué tipos de datos puede recibir como argumentos válidos.
+
+#### Videos recomendados:
+- [Domina las Condicionales en JavaScript: if, else if y else](https://youtu.be/eA5rgS686xk?si=xYNUFaWFwFiMMmVn) de [Profe Luis](https://youtube.com/@luissubiabre?si=a30IqflX9CUM2kg6)
+- [Como usar la Sentencia SWITCH](https://youtu.be/l3kvvGNXy-g?si=-M5QL95MPOBLcGbA) de [GroverTec](https://youtube.com/@grovertec?si=wH-YatJk4QK1ux-X)
+
+### Módulo IV - Control de Flujo: Ciclos
+- ¿Qué es un ciclo o bucle en programación?
+- ¿Qué es una iteración en programación?
+- ¿Qué es un iterador dentro de un bucle `for` en JavaScript?
+- Aprende sobre el bucle `for`.
+- Aprende sobre el bucle `while`.
+- Aprende sobre el bucle `do {} while ()`.
+- Continuar la siguiente iteración con la palabra reservada `continue`.
+- Salir de un bucle con la palabra reservada `break`.
+- ¿Qué pasa cuando un bucle recibe una condición por debajo del valor actual del iterador?
+
+#### Videos recomendados:
+- [Ciclos en JavaScript {for, while, do .. while}](https://youtu.be/v7Iqs_TReLM?si=gGAH2NyKjCrrtejt) de [Emprinnos](https://youtube.com/@emprinnos?si=mhlG1VCSWJlF2Vo5)
+
+### Módulo V - Arrays
+- ¿Qué es un Array en programación?
+- Arrays fijos vs. Arrays dinámicos (listas).
+- ¿Qué tipo de array tiene JavaScript?
+- ¿Cómo definir un array en JS?
+- ¿Cómo acceder a los elementos de un array?
+- ¿Cómo agregar elementos a un array?
+- ¿Cómo modificar un elemento dentro de un array?
+- ¿Cómo eliminar un elemento de un array?
+- ¿Cómo obtener la longitud actual de un array?
+- Aprende a iterar un array de elementos con `for` y `for-of`.
+- Aprende a iterar un array de elementos con `Array.forEach`.
+- ¿Puede un `string` considerarse un array en JS?
+
+#### Videos recomendados:
+- [Arrays y Objetos en JavaScript en 15 minutos](https://youtu.be/5DaZXXbHI_U?si=Qf4ALGCnfQp87wnI) de [deivchoi](https://youtube.com/@deivchoi?si=sXyUKn0VDaactb8i)
+
+### Módulo VI - Funciones
+- ¿Qué es una función en programación?
+- Diferencia entre declaración y definición en programación. [Lectura opcional]
+- ¿Cómo definir una función en JS?
+- Funciones flecha (ES6).
+- Devolver un valor de una función con `return`.
+- ¿Qué es un parámetro de una función?
+- Funciones sin parámetros.
+- Funciones con parámetros.
+- Parámetros por defecto.
+
+#### Videos recomendados:
+- [Funciones en Javascript | Parámetros y Return [Con Ejemplos]](https://youtu.be/e3EyqGnb6XM?si=OLQ1iWvop7gThKSB) de [Code Hive](https://youtube.com/@codehivechannel?si=pLN3gr6JVadX_K-W)
+
+### Módulo VII - Objetos
+- ¿Qué es un objeto en JavaScript?
+- ¿Cuáles son otros nombres con los que se conoce un objeto en programación?
+- ¿Cómo definir un objeto?
+- ¿Qué es una propiedad y un método en el contexto de un objeto JS?
+- Agrega propiedades a un objeto de forma dinámica.
+- Modifica una propiedad existente de un objeto.
+- Aprende a iterar las propiedades de un objeto usando `for-in`.
+- Extrae llaves y valores de un objeto.
+- Aprende a crear arrays de objetos, iterar sobre ellos, modificarlos, agregar y eliminar objetos.
+- Aprende sobre la palabra reservada `this` en el contexto de un objeto JS.
+
+#### Videos recomendados:
+- [¿Qué es this en JavaScript? Explicación fácil, directa y sencilla con ejemplos](https://youtu.be/byirHCoSPFY?si=l-e46pWjGmcnf1Qg) de [midulive](https://youtube.com/@midulive?si=CKbss_Fc44rmTu6p)
+
+### Módulo VII - Mutación
+- ¿Qué es la mutación en JS y cómo se diferencia de la reasignación?
+- ¿Qué tipos de datos en JS pueden ser mutados?
+- ¿Qué pasa cuando reasignas a un tipo de dato mutable marcado como `const`?
+
+### Módulo VIII - Valor vs. Referencia
+- Diferencia entre valor y referencia en programación (incluyendo su uso en funciones y métodos).
+- Tipos de datos tratados como valor en JS.
+- Tipos de datos tratados como referencias en JS.
+- Referencias mutables vs. Referencias inmutables.
+
+#### Videos recomendados:
+- [JavaScript 33 - Paso por Valor vs Referencia](https://youtu.be/tPcA6iDA5yc?si=9_aYINvKnLatHsZF) de [AMazaing Code](https://youtube.com/@amaza-ing?si=jDTYjmycxHeA4axI)
+
+### Módulo IX - Arrays y Objetos
+- ¿Qué es la desestructuración en JS?
+- Desestructura elementos de un array.
+- Desestructura propiedades de un objeto.
+- Desestructuración en parámetros de una función.
+- Aprende sobre el operador rest y spread (`...`).
+
+### Módulo X - Clases
+- ¿Qué es una clase en programación?
+- ¿Qué propósito cumplen las clases en programación?
+- ¿Cómo se define una clase en JS?
+- ¿Que hace el constructor de una clase?
+- ¿Cómo se definen las propiedades y métodos de una clase?
+- ¿Qué es un modificador de acceso de una clase en programación?
+- ¿Cuáles modificadores de acceso soporta JS de forma nativa?
+- ¿A qué se le conoce con el "estado" de una clase?
+- ¿Qué son los setters y getters de una clase?
+- ¿Importa el orden de definición de métodos dentro de una clase?
+- Aprende sobre la palabra reservada `this` en el contexto de una clase JS.
+
+#### Videos recomendados:
+- [Clases en JavaScript – Cómo crear objetos con sintaxis moderna](https://youtu.be/ws4enRwjLG4?si=itJA8vB95xMASnl8) de [JePaFe Dev](https://youtube.com/@jepafedev?si=-JXMJ77AW4hbZUMM)
+
+### Módulo XI - ECMAScript Modules (ES Modules)
+- ¿Qué es un módulo en JS?
+- ¿Cómo se define (exporta) un módulo?
+- Tipos de exportación de un ES Module.
+- ¿Cómo se importa un módulo?
+- Aprende sobre CommonJS, dónde puede ser usado y por qué debe ser evitado en el desarrollo moderno.
+
+### Módulo XII - Asincronía (ES6)
+- ¿Qué es la asincronía en JS?
+- ¿Qué es el event loop?
+- ¿Cuál es el orden de prioridad del event loop?
+- ¿Qué es una promesa en JS?
+- ¿Cómo se define una promesa?
+- Estados de una promesa.
+- ¿Cómo se resuelve una promesa?
+- ¿Cómo se rechaza una promesa?
+- ¿Qué es un callback?
+- ¿Qué función tiene la tupla `async/await`?
+- ¿Qué hace el bloque `try/catch`?
+
+#### Videos recomendados:
+- [Asincronía en JavaScript: Todo lo que necesitas saber](https://youtu.be/KD2AjDAwhJs?si=XvvyIfXmLSyWsHaO) de [Carlos Azaustre - AprendiendoDEV](https://youtube.com/@carlosazaustre?si=diEAsnRkcnnSTjqj)
+- [Como funciona JavaScript, event loop, call stack, task queue](https://youtu.be/kBVPVO0-icw?si=kuTtc6D74kcGQoQV) de [Navis Code](https://youtube.com/@naviscode?si=x3UxkEOcMFXirRP9)
+
+### Módulo XIII - JavaScript Object Notation (JSON)
+- ¿Qué es JSON y para qué se usa?
+- Alternativas previas a JSON.
+- Define un objeto (o array de objetos) en un archivo `.json`.
+- Importa un archivo de tipo JSON.
+- Convierte un objeto JS a un `string` usando `JSON.stringify`.
+- Parsea un objeto en formato `string` a un objeto JS usando `JSON.parse`.
+- ¿Se puede manipular un JSON como un objeto JS?
+
+#### Videos recomendados:
+- [Aprende JSON en 10 minutos](https://youtu.be/YYfediyCwAU?si=4OTPjToK93HtTbsS) de [Uri Marti](https://youtube.com/@urimarti?si=l9r-1IYdgqgk24nr)
+
+### Módulo XIV - Fechas
+- Aprende sobre el objeto global `Date`.
+- Aprende a obtener años, meses y días.
+- Aprende a extraer el tiempo de una fecha.
+- Aprende a crear nuevas fechas con tiempo adelantado/atrasado.
+
+#### Videos recomendados:
+- [Curso Básico de JavaScript 24.- Trabajando con Fechas y Tiempo (Objeto Date)](https://youtu.be/JWCDkQnRwd8?si=8J6-XzBMqTiXSlt8) de [FalconMasters](https://youtube.com/@falconmasters?si=ttFCBD0CTLYy7JiW)
+
+### Módulo XV - Anexos
+- Nullish-Coalescing.
+- Optional Chaining.
+- Diferencia entre Nullish-Coalescing y Falsy Operators.
+- Top-level `await`.
+- El objeto global `Number`.
+- Diferencia entre el método `Number.isNaN()` y la función global `isNaN()`.
+- El objeto global `BigInt`.
+- El objeto global `String`.
+- El objeto global `Boolean`.
+- El objeto global `Object`.
+- `Map`, `WeakMap`, `Set`, `WeakSet`.
+- Agrupación de arrays usando `Object.groupBy`.
+- Aprende sobre la función `eval()` y por qué debe ser totalmente evadida.
+
+#### Videos recomendados:
+- [Nullish Coalescing Operator (??)](https://youtu.be/UYjZ0MDUkn0?si=3s_TKdGEma8VW81v) de [midulive](https://youtube.com/@midulive?si=CKbss_Fc44rmTu6p)
+- [Mejora la legibilidad de tu código con Optional Chaining en JavaScript](https://youtu.be/ShtKwpYSfQg?si=DmlsMHSJCyPRYJEV) de [codigofacilito](https://youtube.com/@codigofacilito?si=TIor-hr8Jv5MJds6)
+- [¿Qué es top-level await? Evitando la IIFE y soporte de navegadores](https://youtu.be/E62-MLR0OlE?si=py4o_lIAu7DsNLRO) de [midulive](https://youtube.com/@midulive?si=CKbss_Fc44rmTu6p)
