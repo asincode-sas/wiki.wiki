@@ -5,18 +5,18 @@
 <table align="center" markdown="1">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/aceballos15" target="_blank">
-        <img src="https://github.com/aceballos15.png" width="80">
+      <a href="https://github.com/CristianDanilo" target="_blank">
+        <img src="https://github.com/CristianDanilo.png" width="80">
       </a><br>
-      <strong>Alex Ceballos</strong><br>
-      <span>Lineamiento Técnico</span>
+      <strong>Cristian Danilo</strong><br>
+      <span><i>Lineamiento Técnico</i></span>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Sebas2402" target="_blank">
         <img src="https://github.com/Sebas2402.png" width="80">
       </a><br>
       <strong>Sebastián Rincón</strong><br>
-      <span>PM</span>
+      <span><i>Product Manager</i></span>
     </td>
   </tr>
 </table>
@@ -30,7 +30,7 @@
   <br>
   <strong>Daniela Osorio</strong><br>
   <span>
-    Líder SCRUM
+    <i>Líder SCRUM</i>
   </span>
 </div>
 
@@ -38,14 +38,20 @@
 
 <table align="center" markdown="1" style="text-align: center;">
   <thead>
-    <th align="center" width="33%">
-      <h3>🌐 Frontend</h3>
+    <th align="center" width="20%">
+      <h3>Frontend</h3>
     </td>
-    <th align="center" width="33%">
-      <h3>⚓ Backend</h3>
+    <th align="center" width="20%">
+      <h3>Backend</h3>
     </td>
-    <th align="center" width="33%">
-      <h3>🚧 Producto Interno</h3>
+    <th align="center" width="20%">
+      <h3>Producto Interno</h3>
+    </th>
+    <th align="center" width="20%">
+      <h3>Reviewers</h3>
+    </th>
+    <th align="center" width="20%">
+      <h3>Despliegues</h3>
     </th>
   </thead>
   <tbody>
@@ -55,35 +61,48 @@
           <img src="https://github.com/RamssCR.png" width="60">
         </a><br>
         <strong>Ramses Pérez</strong><br>
-        <span>Representante</span>
+        <span><i>Representante</i></span>
       </td>
       <td align="center">
-        <a href="https://github.com/wilmarRamirez" target="_blank">
-          <img src="https://github.com/wilmarRamirez.png" width="60">
+        <a href="https://github.com/Alejojsjs14" target="_blank">
+          <img src="https://github.com/Alejojsjs14.png" width="60">
         </a><br>
-        <strong>Wilmar Ramirez</strong><br>
-        <span>Representante</span>
+        <strong>Alejandro Molina</strong><br>
+        <span><i>Representante</i></span>
       </td>
       <td align="center">
         <a href="https://github.com/Jonathan1040" target="_blank">
           <img src="https://github.com/Jonathan1040.png" width="60">
         </a><br>
         <strong>Jonathan Rodríguez</strong><br>
-        <span>Representante</span>
+        <span><i>Representante</i></span>
+      </td>
+      <td align="center">
+        <a href="https://github.com/Jonathan1040" target="_blank">
+          <img src="https://github.com/Jonathan1040.png" width="60">
+        </a><br>
+        <strong>Jonathan Rodríguez</strong><br>
+        <span><i>Producto Interno</i></span>
+      </td>
+      <td align="center">
+        <a href="https://github.com/Alejojsjs14" target="_blank">
+          <img src="https://github.com/Alejojsjs14.png" width="60">
+        </a><br>
+        <strong>Alejandro Molina</strong><br>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/jero345" target="_blank">
-          <img src="https://github.com/jero345.png" width="60">
+        <a href="https://github.com/JJBeta-Dev" target="_blank">
+          <img src="https://github.com/JJBeta-Dev.png" width="60">
         </a><br>
-        <strong>Jerónimo Botero</strong>
+        <strong>Jerónimo Jiménez</strong>
       </td>
       <td align="center">
-        <a href="https://github.com/alejojsjs14" target="_blank">
-          <img src="https://github.com/alejojsjs14.png" width="60">
+        <a href="https://github.com/mylo2003" target="_blank">
+          <img src="https://github.com/mylo2003.png" width="60">
         </a><br>
-        <strong>Alejandro Molina</strong>
+        <strong>Camilo Mora</strong>
       </td>
       <td align="center">
         <a href="https://github.com/MauroLope" target="_blank">
@@ -91,6 +110,14 @@
         </a><br>
         <strong>Mauricio López</strong>
       </td>
+      <td align="center">
+        <a href="https://github.com/RamssCR" target="_blank">
+          <img src="https://github.com/RamssCR.png" width="60">
+        </a><br>
+        <strong>Ramses Pérez</strong><br>
+        <span><i>Frontend & Backend</i></span>
+      </td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td align="center">
@@ -111,22 +138,56 @@
         </a><br>
         <strong>David Quintero</strong><br>
       </td>
+      <td align="center"></td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/mylo2003" target="_blank">
+          <img src="https://github.com/mylo2003.png" width="60">
+        </a><br>
+        <strong>Camilo Mora</strong>
+      </td>
+      <td align="center">
+        <a href="https://github.com/DanielGomez23" target="_blank">
+          <img src="https://github.com/DanielGomez23.png" width="60">
+        </a><br>
+        <strong>Daniel Marin</strong><br>
+      </td>
+      <td align="center">
+        <a href="https://github.com/DanielGomez23" target="_blank">
+          <img src="https://github.com/DanielGomez23.png" width="60">
+        </a><br>
+        <strong>Daniel Marin</strong><br>
+      </td>
+      <td align="center"></td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td align="center">
       </td>
       <td align="center">
-        <a href="https://github.com/DanielGomez23" target="_blank">
-          <img src="https://github.com/DanielGomez23.png" width="60">
+        <a href="https://github.com/MauroLope" target="_blank">
+          <img src="https://github.com/MauroLope.png" width="60">
         </a><br>
-        <strong>Daniel Marin</strong><br>
+        <strong>Mauricio López</strong>
+      </td>
+      <td align="center"></td>
+      <td align="center"></td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td align="center">
       </td>
       <td align="center">
-        <a href="https://github.com/DanielGomez23" target="_blank">
-          <img src="https://github.com/DanielGomez23.png" width="60">
+        <a href="https://github.com/RamssCR" target="_blank">
+          <img src="https://github.com/RamssCR.png" width="60">
         </a><br>
-        <strong>Daniel Marin</strong><br>
+        <strong>Ramses Pérez</strong>
       </td>
+      <td align="center"></td>
+      <td align="center"></td>
+      <td align="center"></td>
     </tr>
   </tbody>
 </table>
